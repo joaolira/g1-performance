@@ -34,12 +34,12 @@ jobs:
         run: |
           mkdir -p "$RUNNER_TEMP/g1-certs"
 
-          curl --fail --silent --show-error --location \
-            https://letsencrypt.org/certs/2025/yr1.pem \
+          curl -fsSL \
+            https://letsencrypt.org/certs/gen-y/int-yr1.pem \
             -o "$RUNNER_TEMP/g1-certs/yr1.pem"
 
-          curl --fail --silent --show-error --location \
-            https://letsencrypt.org/certs/2025/yr-cross.pem \
+          curl -fsSL \
+            https://letsencrypt.org/certs/gen-y/root-yr-by-x1.pem \
             -o "$RUNNER_TEMP/g1-certs/yr-cross.pem"
 
           CA_BUNDLE="$RUNNER_TEMP/g1-certs/ca-bundle.pem"
