@@ -6,8 +6,21 @@ from datetime import datetime, timezone
 import requests
 from bs4 import BeautifulSoup
 ROOT=Path(__file__).resolve().parent
-URL='https://www.ufserj.com.br/futsal/campeonato-carioca-de-futsal-de-base/1-edicao-ano-2026/5641/categoria/sub-11-masculino/21056/estatisticas/defesa'
-def parse(html):
+import unicodedata
+from fractions import Fraction
+
+def club(name):
+    n=unicodedata.normalize('NFKD',name.casefold())
+    n=''.join(c for c in n if not unicodedata.combining(c))
+    if 'boqueirao' in n: return 'Boqueirão'
+    if re.search(r'(?<![a-z0-9])2\s*k(?![a-z0-9])',n): return '2K Sports'
+    return None
+
+def tracked(rows):
+    best=min(Fraction(r['gols_sofridos'],r['jogos']) for r in rows)
+    return [dict(r,clube=club(r['equipe']),melhor_defesa=Fraction(r['gols_sofridos'],r['jogos'])==best) for r in rows if club(r['equipe'])]
+
+def parse(html, config):
     soup=BeautifulSoup(html,'html.parser')
     for table in soup.find_all('table'):
         if 'Melhor Defesa' not in table.get_text(' ',strip=True): continue
@@ -22,22 +35,37 @@ def parse(html):
             if j<=0 or abs(gc/j-avg)>0.00011: raise ValueError('Média inconsistente: '+name)
             rows.append(dict(equipe=name,jogos=j,gols_sofridos=gc,media=round(gc/j,4),posicao=len(rows)+1))
         if len(rows)<2 or len({r['equipe'] for r in rows})!=len(rows) or any(a['media']>b['media'] for a,b in zip(rows,rows[1:])): raise ValueError('Ranking inválido')
-        team=next(r for r in rows if r['equipe'].casefold()=='boqueirão do passeio')
-        return dict(federacao='UFSERJ',campeonato='Campeonato Carioca de Futsal de Base',temporada=2026,categoria='Sub-11 Masculino',fonte=URL,total_equipes=len(rows),boqueirao={**team,'melhor_defesa':team['media']==rows[0]['media']},ranking=rows)
+        return dict(config,total_equipes=len(rows),equipes=tracked(rows),ranking=rows)
     raise ValueError('Tabela de defesa não encontrada')
 def save(path,obj):
     temp=path.with_suffix('.tmp'); temp.write_text(json.dumps(obj,ensure_ascii=False,indent=2),encoding='utf-8'); os.replace(temp,path)
 def main():
+    configs=json.loads((ROOT/'competicoes.json').read_text(encoding='utf-8'))
     test='--teste' in sys.argv
-    if test: html=(ROOT/'amostra.html').read_text(encoding='utf-8')
-    else:
-        response=requests.get(URL,timeout=(10,40),headers={'User-Agent':'G1Performance/1.0 (consulta estatistica publica)' }); response.raise_for_status(); html=response.text
-    data=parse(html); data['consultado_em']=datetime.now(timezone.utc).isoformat(); data['modo']='amostra' if test else 'online'
-    if test: print(json.dumps(data,ensure_ascii=False,indent=2)); return
+    if test:
+        print(json.dumps(parse((ROOT/'amostra.html').read_text(encoding='utf-8'),configs[0]),ensure_ascii=False,indent=2)); return
     folder=ROOT/'dados'; folder.mkdir(exist_ok=True)
-    save(folder/'atual.json',data)
-    hist=folder/'historico'; hist.mkdir(exist_ok=True); save(hist/(datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%S%fZ')+'.json'),data)
-    print('Coleta concluída:',data['boqueirao'])
+    path=folder/'atual.json'
+    previous=json.loads(path.read_text(encoding='utf-8')) if path.exists() else []
+    if isinstance(previous,dict): previous=[previous]
+    previous={d['fonte']:d for d in previous}
+    results=[]; fresh=[]
+    for config in configs:
+        now=datetime.now(timezone.utc).isoformat()
+        try:
+            response=requests.get(config['fonte'],timeout=(10,40),headers={'User-Agent':'G1Performance/2.0 (consulta estatistica publica)'})
+            response.raise_for_status()
+            d=parse(response.text,config); d.update(consultado_em=now,modo='online',status='ok'); fresh.append(d)
+            print(config['campeonato'],len(d['ranking']),[r['equipe'] for r in d['equipes']])
+        except Exception as e:
+            d=dict(previous.get(config['fonte'],config)); d.update(status='desatualizado' if d.get('ranking') else 'indisponivel',tentativa_em=now)
+            if d.get('ranking'): d['equipes']=tracked(d['ranking'])
+            print('AVISO:',config['campeonato'],str(e),file=sys.stderr)
+        results.append(d)
+    if not fresh: raise RuntimeError('Todas as consultas falharam; dados preservados')
+    save(path,results)
+    hist=folder/'historico'; hist.mkdir(exist_ok=True)
+    save(hist/(datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%S%fZ')+'.json'),fresh)
 if __name__=='__main__':
     try: main()
-    except Exception as e: print('Falha na coleta; dados anteriores preservados:',e,file=sys.stderr); sys.exit(1)
+    except Exception as e: print('Falha:',e,file=sys.stderr); sys.exit(1)
