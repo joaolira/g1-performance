@@ -10,7 +10,7 @@
     "grupos_esperados": 4,
     "equipes_esperadas": 20,
     "status": "indisponivel",
-    "tentativa_em": "2026-11-28T16:50:12.831079+00:00"
+    "tentativa_em": "2026-11-28T21:46:25.251196+00:00"
   },
   {
     "federacao": "FFSERJ",
@@ -23,7 +23,7 @@
     "grupos_esperados": 4,
     "equipes_esperadas": 24,
     "status": "indisponivel",
-    "tentativa_em": "2026-11-28T16:50:13.075232+00:00"
+    "tentativa_em": "2026-11-28T21:46:25.459902+00:00"
   },
   {
     "federacao": "UFSERJ",
@@ -159,7 +159,7 @@
         "posicao": 16
       }
     ],
-    "consultado_em": "2026-11-28T16:50:13.118389+00:00",
+    "consultado_em": "2026-11-28T21:46:25.511633+00:00",
     "modo": "online",
     "status": "ok"
   },
@@ -241,7 +241,7 @@
         "posicao": 8
       }
     ],
-    "consultado_em": "2026-11-28T16:50:15.696517+00:00",
+    "consultado_em": "2026-11-28T21:46:26.310451+00:00",
     "modo": "online",
     "status": "ok"
   },
@@ -295,7 +295,7 @@
         "posicao": 4
       }
     ],
-    "consultado_em": "2026-11-28T16:50:16.638258+00:00",
+    "consultado_em": "2026-11-28T21:46:26.763620+00:00",
     "modo": "online",
     "status": "ok"
   },
@@ -370,7 +370,7 @@
         "posicao": 7
       }
     ],
-    "consultado_em": "2026-11-28T16:50:17.478708+00:00",
+    "consultado_em": "2026-11-28T21:46:27.454495+00:00",
     "modo": "online",
     "status": "ok"
   }
