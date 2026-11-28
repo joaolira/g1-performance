@@ -1,0 +1,132 @@
+{
+  "federacao": "UFSERJ",
+  "campeonato": "Campeonato Carioca de Futsal de Base",
+  "temporada": 2026,
+  "categoria": "Sub-11 Masculino",
+  "fonte": "https://www.ufserj.com.br/futsal/campeonato-carioca-de-futsal-de-base/1-edicao-ano-2026/5641/categoria/sub-11-masculino/21056/estatisticas/defesa",
+  "total_equipes": 16,
+  "boqueirao": {
+    "equipe": "Boqueirão do Passeio",
+    "jogos": 6,
+    "gols_sofridos": 6,
+    "media": 1.0,
+    "posicao": 1,
+    "melhor_defesa": true
+  },
+  "ranking": [
+    {
+      "equipe": "Boqueirão do Passeio",
+      "jogos": 6,
+      "gols_sofridos": 6,
+      "media": 1.0,
+      "posicao": 1
+    },
+    {
+      "equipe": "Sampaio Futsal / +1 Treinin",
+      "jogos": 6,
+      "gols_sofridos": 7,
+      "media": 1.1667,
+      "posicao": 2
+    },
+    {
+      "equipe": "Hebraica Futsal",
+      "jogos": 5,
+      "gols_sofridos": 6,
+      "media": 1.2,
+      "posicao": 3
+    },
+    {
+      "equipe": "Mello T.C./ACF7",
+      "jogos": 5,
+      "gols_sofridos": 7,
+      "media": 1.4,
+      "posicao": 4
+    },
+    {
+      "equipe": "Irajá AC/1001 Auto Peças",
+      "jogos": 6,
+      "gols_sofridos": 11,
+      "media": 1.8333,
+      "posicao": 5
+    },
+    {
+      "equipe": "Grau 10 Futsal",
+      "jogos": 6,
+      "gols_sofridos": 12,
+      "media": 2.0,
+      "posicao": 6
+    },
+    {
+      "equipe": "FCD/BPCC",
+      "jogos": 5,
+      "gols_sofridos": 10,
+      "media": 2.0,
+      "posicao": 7
+    },
+    {
+      "equipe": "Duque de Caxias FC",
+      "jogos": 6,
+      "gols_sofridos": 17,
+      "media": 2.8333,
+      "posicao": 8
+    },
+    {
+      "equipe": "Ascaer",
+      "jogos": 6,
+      "gols_sofridos": 19,
+      "media": 3.1667,
+      "posicao": 9
+    },
+    {
+      "equipe": "Penha E.C.",
+      "jogos": 6,
+      "gols_sofridos": 19,
+      "media": 3.1667,
+      "posicao": 10
+    },
+    {
+      "equipe": "Bangu A.C.",
+      "jogos": 5,
+      "gols_sofridos": 18,
+      "media": 3.6,
+      "posicao": 11
+    },
+    {
+      "equipe": "TS Academy",
+      "jogos": 6,
+      "gols_sofridos": 24,
+      "media": 4.0,
+      "posicao": 12
+    },
+    {
+      "equipe": "CT Clube das Torcidas",
+      "jogos": 6,
+      "gols_sofridos": 26,
+      "media": 4.3333,
+      "posicao": 13
+    },
+    {
+      "equipe": "Atl. Rocha Miranda",
+      "jogos": 6,
+      "gols_sofridos": 28,
+      "media": 4.6667,
+      "posicao": 14
+    },
+    {
+      "equipe": "Casa de España/Mister RP",
+      "jogos": 6,
+      "gols_sofridos": 34,
+      "media": 5.6667,
+      "posicao": 15
+    },
+    {
+      "equipe": "Gaviões de Ouro",
+      "jogos": 6,
+      "gols_sofridos": 42,
+      "media": 7.0,
+      "posicao": 16
+    }
+  ],
+  "consultado_em": "2026-11-28T15:06:13.362659+00:00",
+  "modo": "online"
+}
