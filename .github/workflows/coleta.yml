@@ -24,24 +24,42 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Atualizar certificados SSL
-        run: |
-          sudo apt-get update
-          sudo apt-get install --reinstall -y ca-certificates
-          sudo update-ca-certificates
-
       - name: Instalar bibliotecas
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
           pip install --upgrade certifi requests urllib3 truststore
 
-      - name: Diagnosticar SSL UFSERJ
+      - name: Corrigir cadeia SSL UFSERJ
+        run: |
+          mkdir -p "$RUNNER_TEMP/g1-certs"
+
+          curl --fail --silent --show-error --location \
+            https://letsencrypt.org/certs/2025/yr1.pem \
+            -o "$RUNNER_TEMP/g1-certs/yr1.pem"
+
+          curl --fail --silent --show-error --location \
+            https://letsencrypt.org/certs/2025/yr-cross.pem \
+            -o "$RUNNER_TEMP/g1-certs/yr-cross.pem"
+
+          CA_BUNDLE="$RUNNER_TEMP/g1-certs/ca-bundle.pem"
+
+          cat "$(python -m certifi)" \
+            "$RUNNER_TEMP/g1-certs/yr1.pem" \
+            "$RUNNER_TEMP/g1-certs/yr-cross.pem" \
+            > "$CA_BUNDLE"
+
+          echo "REQUESTS_CA_BUNDLE=$CA_BUNDLE" >> "$GITHUB_ENV"
+          echo "SSL_CERT_FILE=$CA_BUNDLE" >> "$GITHUB_ENV"
+
+      - name: Validar SSL UFSERJ
         run: |
           openssl s_client \
             -connect www.ufserj.com.br:443 \
             -servername www.ufserj.com.br \
-            -showcerts </dev/null
+            -verify_hostname www.ufserj.com.br \
+            -CAfile "$REQUESTS_CA_BUNDLE" \
+            -verify_return_error </dev/null
 
       - name: Executar robo G1
         run: python coletor.py
