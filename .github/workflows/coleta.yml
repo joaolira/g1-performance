@@ -24,8 +24,24 @@ jobs:
         with:
           python-version: '3.12'
 
+      - name: Atualizar certificados SSL
+        run: |
+          sudo apt-get update
+          sudo apt-get install --reinstall -y ca-certificates
+          sudo update-ca-certificates
+
       - name: Instalar bibliotecas
-        run: pip install -r requirements.txt
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+          pip install --upgrade certifi requests urllib3 truststore
+
+      - name: Diagnosticar SSL UFSERJ
+        run: |
+          openssl s_client \
+            -connect www.ufserj.com.br:443 \
+            -servername www.ufserj.com.br \
+            -showcerts </dev/null
 
       - name: Executar robo G1
         run: python coletor.py
