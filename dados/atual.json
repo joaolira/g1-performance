@@ -1,10 +1,38 @@
 [
   {
+    "federacao": "FFSERJ",
+    "campeonato": "Campeonato Carioca — Série Prata",
+    "temporada": 2026,
+    "categoria": "Sub-11 Masculino",
+    "fonte": "https://www.futsalrj.com.br/index.php/campeonatos/competicoes/caroca-ranking/carioca-ranking-sub11-prata",
+    "criterio": "gc",
+    "fase": "Fase classificatória",
+    "grupos_esperados": 4,
+    "equipes_esperadas": 20,
+    "status": "indisponivel",
+    "tentativa_em": "2026-11-28T16:50:12.831079+00:00"
+  },
+  {
+    "federacao": "FFSERJ",
+    "campeonato": "Campeonato Estadual — Série Prata",
+    "temporada": 2026,
+    "categoria": "Sub-11 Masculino",
+    "fonte": "https://www.futsalrj.com.br/index.php/campeonatos/estadual/estadual-ranking/estadual-ranking-sub11-prata",
+    "criterio": "gc",
+    "fase": "Fase classificatória",
+    "grupos_esperados": 4,
+    "equipes_esperadas": 24,
+    "status": "indisponivel",
+    "tentativa_em": "2026-11-28T16:50:13.075232+00:00"
+  },
+  {
     "federacao": "UFSERJ",
     "campeonato": "Campeonato Carioca de Futsal de Base",
     "temporada": 2026,
     "categoria": "Sub-11 Masculino",
     "fonte": "https://www.ufserj.com.br/futsal/campeonato-carioca-de-futsal-de-base/1-edicao-ano-2026/5641/categoria/sub-11-masculino/21056/estatisticas/defesa",
+    "criterio": "media",
+    "fase": "Ranking oficial",
     "total_equipes": 16,
     "equipes": [
       {
@@ -131,7 +159,7 @@
         "posicao": 16
       }
     ],
-    "consultado_em": "2026-11-28T16:44:20.472951+00:00",
+    "consultado_em": "2026-11-28T16:50:13.118389+00:00",
     "modo": "online",
     "status": "ok"
   },
@@ -141,6 +169,8 @@
     "temporada": 2026,
     "categoria": "Sub-11 Masculino",
     "fonte": "https://www.ufserj.com.br/futsal/copa-rio-de-futsal/1-edicao-ano-2026/5638/categoria/sub-11-masculino/21048/estatisticas/defesa",
+    "criterio": "media",
+    "fase": "Ranking oficial",
     "total_equipes": 8,
     "equipes": [
       {
@@ -211,7 +241,7 @@
         "posicao": 8
       }
     ],
-    "consultado_em": "2026-11-28T16:44:21.440082+00:00",
+    "consultado_em": "2026-11-28T16:50:15.696517+00:00",
     "modo": "online",
     "status": "ok"
   },
@@ -221,6 +251,8 @@
     "temporada": 2026,
     "categoria": "Sub-11 Masculino",
     "fonte": "https://www.ufserj.com.br/futsal/copa-uniao-de-futsal/1-edicao-ano-2026/5463/categoria/sub-11-masculino/20331/estatisticas/defesa",
+    "criterio": "media",
+    "fase": "Ranking oficial",
     "total_equipes": 4,
     "equipes": [
       {
@@ -263,7 +295,7 @@
         "posicao": 4
       }
     ],
-    "consultado_em": "2026-11-28T16:44:22.265127+00:00",
+    "consultado_em": "2026-11-28T16:50:16.638258+00:00",
     "modo": "online",
     "status": "ok"
   },
@@ -273,6 +305,8 @@
     "temporada": 2026,
     "categoria": "Sub-11 Masculino",
     "fonte": "https://www.ufserj.com.br/futsal/campeonato-estadual-de-futsal-de-base/1-edicao-ano-2026/5387/categoria/sub-11-masculino/20066/estatisticas/defesa",
+    "criterio": "media",
+    "fase": "Ranking oficial",
     "total_equipes": 7,
     "equipes": [
       {
@@ -336,7 +370,7 @@
         "posicao": 7
       }
     ],
-    "consultado_em": "2026-11-28T16:44:23.035914+00:00",
+    "consultado_em": "2026-11-28T16:50:17.478708+00:00",
     "modo": "online",
     "status": "ok"
   }
