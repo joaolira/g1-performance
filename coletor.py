@@ -16,11 +16,34 @@ def club(name):
     if re.search(r'(?<![a-z0-9])2\s*k(?![a-z0-9])',n): return '2K Sports'
     return None
 
-def tracked(rows):
-    best=min(Fraction(r['gols_sofridos'],r['jogos']) for r in rows)
-    return [dict(r,clube=club(r['equipe']),melhor_defesa=Fraction(r['gols_sofridos'],r['jogos'])==best) for r in rows if club(r['equipe'])]
+def score(r, config):
+    return r['gols_sofridos'] if config.get('criterio')=='gc' else Fraction(r['gols_sofridos'],r['jogos'])
+
+def tracked(rows, config):
+    best=min(score(r,config) for r in rows)
+    return [dict(r,clube=club(r['equipe']),melhor_defesa=score(r,config)==best) for r in rows if club(r['equipe'])]
+
+def parse_ffserj(html, config):
+    soup=BeautifulSoup(html,'html.parser')
+    groups=soup.select('.ranking-group-container')
+    if len(groups)!=config['grupos_esperados']: raise ValueError('Quantidade de chaves inesperada')
+    rows=[]
+    for group in groups:
+        title=group.find_previous('h3',class_='division-title')
+        if not title or not re.fullmatch(r'CHAVE [A-Z]',title.get_text(strip=True),re.I): raise ValueError('Chave classificatória não identificada')
+        for card in group.select('.team-card'):
+            name=card.select_one('.tc-name span').get_text(strip=True)
+            stats={x.select_one('.tc-stat-label').get_text(strip=True):x.select_one('.tc-stat-val').get_text(strip=True) for x in card.select('.tc-stat-item')}
+            j,gc=int(stats['J']),int(stats['GC'])
+            if j<=0 or gc<0 or not name: raise ValueError('Registro inválido: '+name)
+            rows.append(dict(equipe=name,jogos=j,gols_sofridos=gc,media=round(gc/j,4),grupo=title.get_text(strip=True)))
+    if len(rows)!=config['equipes_esperadas'] or len({r['equipe'] for r in rows})!=len(rows): raise ValueError('Ranking incompleto ou duplicado')
+    rows.sort(key=lambda r:(r['gols_sofridos'],r['equipe']))
+    for i,r in enumerate(rows): r['posicao']=next(k+1 for k,x in enumerate(rows) if x['gols_sofridos']==r['gols_sofridos'])
+    return dict(config,total_equipes=len(rows),equipes=tracked(rows,config),ranking=rows)
 
 def parse(html, config):
+    if config['federacao']=='FFSERJ': return parse_ffserj(html,config)
     soup=BeautifulSoup(html,'html.parser')
     for table in soup.find_all('table'):
         if 'Melhor Defesa' not in table.get_text(' ',strip=True): continue
@@ -35,7 +58,7 @@ def parse(html, config):
             if j<=0 or abs(gc/j-avg)>0.00011: raise ValueError('Média inconsistente: '+name)
             rows.append(dict(equipe=name,jogos=j,gols_sofridos=gc,media=round(gc/j,4),posicao=len(rows)+1))
         if len(rows)<2 or len({r['equipe'] for r in rows})!=len(rows) or any(a['media']>b['media'] for a,b in zip(rows,rows[1:])): raise ValueError('Ranking inválido')
-        return dict(config,total_equipes=len(rows),equipes=tracked(rows),ranking=rows)
+        return dict(config,total_equipes=len(rows),equipes=tracked(rows,config),ranking=rows)
     raise ValueError('Tabela de defesa não encontrada')
 def save(path,obj):
     temp=path.with_suffix('.tmp'); temp.write_text(json.dumps(obj,ensure_ascii=False,indent=2),encoding='utf-8'); os.replace(temp,path)
@@ -43,7 +66,7 @@ def main():
     configs=json.loads((ROOT/'competicoes.json').read_text(encoding='utf-8'))
     test='--teste' in sys.argv
     if test:
-        print(json.dumps(parse((ROOT/'amostra.html').read_text(encoding='utf-8'),configs[0]),ensure_ascii=False,indent=2)); return
+        print(json.dumps(parse((ROOT/'amostra.html').read_text(encoding='utf-8'),next(c for c in configs if c['federacao']=='UFSERJ')),ensure_ascii=False,indent=2)); return
     folder=ROOT/'dados'; folder.mkdir(exist_ok=True)
     path=folder/'atual.json'
     previous=json.loads(path.read_text(encoding='utf-8')) if path.exists() else []
@@ -59,7 +82,7 @@ def main():
             print(config['campeonato'],len(d['ranking']),[r['equipe'] for r in d['equipes']])
         except Exception as e:
             d=dict(previous.get(config['fonte'],config)); d.update(status='desatualizado' if d.get('ranking') else 'indisponivel',tentativa_em=now)
-            if d.get('ranking'): d['equipes']=tracked(d['ranking'])
+            if d.get('ranking'): d['equipes']=tracked(d['ranking'],config)
             print('AVISO:',config['campeonato'],str(e),file=sys.stderr)
         results.append(d)
     if not fresh: raise RuntimeError('Todas as consultas falharam; dados preservados')
