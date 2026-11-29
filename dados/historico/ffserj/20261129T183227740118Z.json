@@ -1,0 +1,412 @@
+[
+  {
+    "federacao": "FFSERJ",
+    "campeonato": "Campeonato Carioca — Série Prata",
+    "temporada": 2026,
+    "categoria": "Sub-11 Masculino",
+    "fonte": "https://www.futsalrj.com.br/index.php/campeonatos/competicoes/caroca-ranking/carioca-ranking-sub11-prata",
+    "criterio": "gc",
+    "fase": "Fase classificatória",
+    "grupos_esperados": 4,
+    "equipes_esperadas": 20,
+    "total_equipes": 20,
+    "equipes": [
+      {
+        "equipe": "C.R. BOQUEIRÃO DO PASSEIO",
+        "jogos": 8,
+        "gols_sofridos": 14,
+        "media": 1.75,
+        "grupo": "CHAVE C",
+        "posicao": 2,
+        "clube": "Boqueirão",
+        "melhor_defesa": false
+      }
+    ],
+    "ranking": [
+      {
+        "equipe": "BARRA FUTSAL",
+        "jogos": 8,
+        "gols_sofridos": 5,
+        "media": 0.625,
+        "grupo": "CHAVE B",
+        "posicao": 1
+      },
+      {
+        "equipe": "C.R. BOQUEIRÃO DO PASSEIO",
+        "jogos": 8,
+        "gols_sofridos": 14,
+        "media": 1.75,
+        "grupo": "CHAVE C",
+        "posicao": 2
+      },
+      {
+        "equipe": "FRIBURGUENSE FUTSAL",
+        "jogos": 8,
+        "gols_sofridos": 16,
+        "media": 2.0,
+        "grupo": "CHAVE B",
+        "posicao": 3
+      },
+      {
+        "equipe": "FONSECA A.C.",
+        "jogos": 8,
+        "gols_sofridos": 18,
+        "media": 2.25,
+        "grupo": "CHAVE D",
+        "posicao": 4
+      },
+      {
+        "equipe": "RIO ESPORTE",
+        "jogos": 8,
+        "gols_sofridos": 22,
+        "media": 2.75,
+        "grupo": "CHAVE A",
+        "posicao": 5
+      },
+      {
+        "equipe": "SÃO GONÇALO E.C.",
+        "jogos": 8,
+        "gols_sofridos": 22,
+        "media": 2.75,
+        "grupo": "CHAVE B",
+        "posicao": 5
+      },
+      {
+        "equipe": "OLARIA A.C.",
+        "jogos": 8,
+        "gols_sofridos": 23,
+        "media": 2.875,
+        "grupo": "CHAVE B",
+        "posicao": 7
+      },
+      {
+        "equipe": "RESENDE F.C.",
+        "jogos": 8,
+        "gols_sofridos": 23,
+        "media": 2.875,
+        "grupo": "CHAVE D",
+        "posicao": 7
+      },
+      {
+        "equipe": "FCD/BRAZ DE PINA C.C.",
+        "jogos": 8,
+        "gols_sofridos": 24,
+        "media": 3.0,
+        "grupo": "CHAVE C",
+        "posicao": 9
+      },
+      {
+        "equipe": "S.E. REAL",
+        "jogos": 8,
+        "gols_sofridos": 24,
+        "media": 3.0,
+        "grupo": "CHAVE D",
+        "posicao": 9
+      },
+      {
+        "equipe": "COMARY FUTSAL",
+        "jogos": 8,
+        "gols_sofridos": 27,
+        "media": 3.375,
+        "grupo": "CHAVE C",
+        "posicao": 11
+      },
+      {
+        "equipe": "JACAREPAGUÁ T.C.",
+        "jogos": 8,
+        "gols_sofridos": 29,
+        "media": 3.625,
+        "grupo": "CHAVE B",
+        "posicao": 12
+      },
+      {
+        "equipe": "BRADESCO SEGUROS",
+        "jogos": 8,
+        "gols_sofridos": 32,
+        "media": 4.0,
+        "grupo": "CHAVE D",
+        "posicao": 13
+      },
+      {
+        "equipe": "CASCADURA T.C.",
+        "jogos": 8,
+        "gols_sofridos": 32,
+        "media": 4.0,
+        "grupo": "CHAVE A",
+        "posicao": 13
+      },
+      {
+        "equipe": "HELÊNICO A.C./SPORTS FRIENDS",
+        "jogos": 8,
+        "gols_sofridos": 35,
+        "media": 4.375,
+        "grupo": "CHAVE C",
+        "posicao": 15
+      },
+      {
+        "equipe": "ASCAER",
+        "jogos": 8,
+        "gols_sofridos": 36,
+        "media": 4.5,
+        "grupo": "CHAVE A",
+        "posicao": 16
+      },
+      {
+        "equipe": "CELECAU/IBC",
+        "jogos": 8,
+        "gols_sofridos": 38,
+        "media": 4.75,
+        "grupo": "CHAVE A",
+        "posicao": 17
+      },
+      {
+        "equipe": "PALMEIRA F.C.",
+        "jogos": 8,
+        "gols_sofridos": 43,
+        "media": 5.375,
+        "grupo": "CHAVE C",
+        "posicao": 18
+      },
+      {
+        "equipe": "MARÃ T.C./IEE",
+        "jogos": 8,
+        "gols_sofridos": 46,
+        "media": 5.75,
+        "grupo": "CHAVE A",
+        "posicao": 19
+      },
+      {
+        "equipe": "RV ESPORTES /CCJ",
+        "jogos": 8,
+        "gols_sofridos": 54,
+        "media": 6.75,
+        "grupo": "CHAVE D",
+        "posicao": 20
+      }
+    ],
+    "consultado_em": "2026-11-29T18:32:24.212062+00:00",
+    "modo": "online",
+    "status": "ok"
+  },
+  {
+    "federacao": "FFSERJ",
+    "campeonato": "Campeonato Estadual — Série Prata",
+    "temporada": 2026,
+    "categoria": "Sub-11 Masculino",
+    "fonte": "https://www.futsalrj.com.br/index.php/campeonatos/estadual/estadual-ranking/estadual-ranking-sub11-prata",
+    "criterio": "gc",
+    "fase": "Fase classificatória",
+    "grupos_esperados": 4,
+    "equipes_esperadas": 24,
+    "total_equipes": 24,
+    "equipes": [
+      {
+        "equipe": "C.R. BOQUEIRÃO DO PASSEIO",
+        "jogos": 10,
+        "gols_sofridos": 15,
+        "media": 1.5,
+        "grupo": "CHAVE C",
+        "posicao": 1,
+        "clube": "Boqueirão",
+        "melhor_defesa": true
+      }
+    ],
+    "ranking": [
+      {
+        "equipe": "C.R. BOQUEIRÃO DO PASSEIO",
+        "jogos": 10,
+        "gols_sofridos": 15,
+        "media": 1.5,
+        "grupo": "CHAVE C",
+        "posicao": 1
+      },
+      {
+        "equipe": "SÃO GONÇALO E.C.",
+        "jogos": 10,
+        "gols_sofridos": 20,
+        "media": 2.0,
+        "grupo": "CHAVE C",
+        "posicao": 2
+      },
+      {
+        "equipe": "COMARY FUTSAL",
+        "jogos": 10,
+        "gols_sofridos": 21,
+        "media": 2.1,
+        "grupo": "CHAVE B",
+        "posicao": 3
+      },
+      {
+        "equipe": "FRIBURGUENSE FUTSAL",
+        "jogos": 10,
+        "gols_sofridos": 24,
+        "media": 2.4,
+        "grupo": "CHAVE C",
+        "posicao": 4
+      },
+      {
+        "equipe": "ACF7/MELLO T.C.",
+        "jogos": 10,
+        "gols_sofridos": 25,
+        "media": 2.5,
+        "grupo": "CHAVE A",
+        "posicao": 5
+      },
+      {
+        "equipe": "OLARIA A.C.",
+        "jogos": 10,
+        "gols_sofridos": 25,
+        "media": 2.5,
+        "grupo": "CHAVE D",
+        "posicao": 5
+      },
+      {
+        "equipe": "MARÃ T.C./IEE",
+        "jogos": 10,
+        "gols_sofridos": 26,
+        "media": 2.6,
+        "grupo": "CHAVE B",
+        "posicao": 7
+      },
+      {
+        "equipe": "BRADESCO SEGUROS",
+        "jogos": 10,
+        "gols_sofridos": 28,
+        "media": 2.8,
+        "grupo": "CHAVE D",
+        "posicao": 8
+      },
+      {
+        "equipe": "RV ESPORTES /CCJ",
+        "jogos": 10,
+        "gols_sofridos": 28,
+        "media": 2.8,
+        "grupo": "CHAVE C",
+        "posicao": 8
+      },
+      {
+        "equipe": "ASCAER",
+        "jogos": 10,
+        "gols_sofridos": 31,
+        "media": 3.1,
+        "grupo": "CHAVE B",
+        "posicao": 10
+      },
+      {
+        "equipe": "CELECAU/IBC",
+        "jogos": 10,
+        "gols_sofridos": 31,
+        "media": 3.1,
+        "grupo": "CHAVE A",
+        "posicao": 10
+      },
+      {
+        "equipe": "FCD/BRAZ DE PINA C.C.",
+        "jogos": 10,
+        "gols_sofridos": 31,
+        "media": 3.1,
+        "grupo": "CHAVE B",
+        "posicao": 10
+      },
+      {
+        "equipe": "NÁUTICO FUTSAL VR",
+        "jogos": 10,
+        "gols_sofridos": 32,
+        "media": 3.2,
+        "grupo": "CHAVE C",
+        "posicao": 13
+      },
+      {
+        "equipe": "RIO ESPORTE",
+        "jogos": 10,
+        "gols_sofridos": 34,
+        "media": 3.4,
+        "grupo": "CHAVE D",
+        "posicao": 14
+      },
+      {
+        "equipe": "RESENDE F.C. RIO",
+        "jogos": 10,
+        "gols_sofridos": 36,
+        "media": 3.6,
+        "grupo": "CHAVE D",
+        "posicao": 15
+      },
+      {
+        "equipe": "JACAREPAGUÁ T.C.",
+        "jogos": 10,
+        "gols_sofridos": 40,
+        "media": 4.0,
+        "grupo": "CHAVE A",
+        "posicao": 16
+      },
+      {
+        "equipe": "MAGÉ FUTSAL",
+        "jogos": 10,
+        "gols_sofridos": 40,
+        "media": 4.0,
+        "grupo": "CHAVE A",
+        "posicao": 16
+      },
+      {
+        "equipe": "S.E. REAL",
+        "jogos": 10,
+        "gols_sofridos": 40,
+        "media": 4.0,
+        "grupo": "CHAVE A",
+        "posicao": 16
+      },
+      {
+        "equipe": "GF7/MONTANHA",
+        "jogos": 10,
+        "gols_sofridos": 41,
+        "media": 4.1,
+        "grupo": "CHAVE B",
+        "posicao": 19
+      },
+      {
+        "equipe": "HELÊNICO A.C./SPORTS FRIENDS",
+        "jogos": 10,
+        "gols_sofridos": 42,
+        "media": 4.2,
+        "grupo": "CHAVE A",
+        "posicao": 20
+      },
+      {
+        "equipe": "RW ACADEMY",
+        "jogos": 10,
+        "gols_sofridos": 42,
+        "media": 4.2,
+        "grupo": "CHAVE C",
+        "posicao": 20
+      },
+      {
+        "equipe": "RESENDE F.C.",
+        "jogos": 10,
+        "gols_sofridos": 44,
+        "media": 4.4,
+        "grupo": "CHAVE D",
+        "posicao": 22
+      },
+      {
+        "equipe": "BANGU A.C./ÁVILA SPORTS",
+        "jogos": 10,
+        "gols_sofridos": 46,
+        "media": 4.6,
+        "grupo": "CHAVE B",
+        "posicao": 23
+      },
+      {
+        "equipe": "GRAU 10",
+        "jogos": 10,
+        "gols_sofridos": 75,
+        "media": 7.5,
+        "grupo": "CHAVE D",
+        "posicao": 24
+      }
+    ],
+    "consultado_em": "2026-11-29T18:32:26.054706+00:00",
+    "modo": "online",
+    "status": "ok"
+  }
+]
