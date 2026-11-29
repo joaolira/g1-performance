@@ -1,0 +1,35 @@
+name: Diagnostico FFSERJ
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  diagnostico:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Testar acesso FFSERJ
+        run: |
+          curl -sS -L --max-time 40 \
+            -A "G1Performance/2.0 (consulta estatistica publica)" \
+            -D headers.txt \
+            -o resposta.html \
+            -w '\nHTTP: %{http_code}\n' \
+            "https://www.futsalrj.com.br/index.php/campeonatos/competicoes/caroca-ranking/carioca-ranking-sub11-prata"
+
+          echo "=== CABECALHOS ==="
+          grep -Ei '^(HTTP/|server:|content-type:|retry-after:|cf-mitigated:)' headers.txt || true
+
+          echo "=== RESPOSTA ==="
+          head -c 2000 resposta.html
+          echo
+
+          echo "=== VALIDACAO DOS DADOS ==="
+          if grep -q "tc-stat-label" resposta.html; then
+            echo "DADOS ENCONTRADOS"
+          else
+            echo "DADOS NAO ENCONTRADOS"
+          fi
