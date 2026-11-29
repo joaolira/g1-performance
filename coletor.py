@@ -64,12 +64,15 @@ def save(path,obj):
     temp=path.with_suffix('.tmp'); temp.write_text(json.dumps(obj,ensure_ascii=False,indent=2),encoding='utf-8'); os.replace(temp,path)
 def main():
     configs=json.loads((ROOT/'competicoes.json').read_text(encoding='utf-8'))
+    federacao='FFSERJ' if '--ffserj' in sys.argv else 'UFSERJ'
+    configs=[c for c in configs if c['federacao']==federacao]
     test='--teste' in sys.argv
     if test:
         print(json.dumps(parse((ROOT/'amostra.html').read_text(encoding='utf-8'),next(c for c in configs if c['federacao']=='UFSERJ')),ensure_ascii=False,indent=2)); return
     folder=ROOT/'dados'; folder.mkdir(exist_ok=True)
-    path=folder/'atual.json'
-    previous=json.loads(path.read_text(encoding='utf-8')) if path.exists() else []
+    path=folder/(federacao.lower()+'.json')
+    fallback=path if path.exists() else folder/'atual.json'
+    previous=json.loads(fallback.read_text(encoding='utf-8')) if fallback.exists() else []
     if isinstance(previous,dict): previous=[previous]
     previous={d['fonte']:d for d in previous}
     results=[]; fresh=[]
@@ -87,7 +90,7 @@ def main():
         results.append(d)
     if not fresh: raise RuntimeError('Todas as consultas falharam; dados preservados')
     save(path,results)
-    hist=folder/'historico'; hist.mkdir(exist_ok=True)
+    hist=folder/'historico'/federacao.lower(); hist.mkdir(parents=True,exist_ok=True)
     save(hist/(datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%S%fZ')+'.json'),fresh)
 if __name__=='__main__':
     try: main()
