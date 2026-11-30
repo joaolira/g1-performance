@@ -133,7 +133,7 @@
         "posicao": 16
       }
     ],
-    "consultado_em": "2026-11-29T20:40:02.521470+00:00",
+    "consultado_em": "2026-11-30T01:09:54.470460+00:00",
     "modo": "online",
     "status": "ok"
   },
@@ -149,10 +149,10 @@
     "equipes": [
       {
         "equipe": "2K Sports",
-        "jogos": 5,
-        "gols_sofridos": 15,
+        "jogos": 6,
+        "gols_sofridos": 18,
         "media": 3.0,
-        "posicao": 4,
+        "posicao": 3,
         "clube": "2K Sports",
         "melhor_defesa": false
       }
@@ -173,24 +173,24 @@
         "posicao": 2
       },
       {
-        "equipe": "Atletico Guanabara",
+        "equipe": "2K Sports",
         "jogos": 6,
         "gols_sofridos": 18,
         "media": 3.0,
         "posicao": 3
       },
       {
-        "equipe": "2K Sports",
-        "jogos": 5,
-        "gols_sofridos": 15,
+        "equipe": "Atletico Guanabara",
+        "jogos": 6,
+        "gols_sofridos": 18,
         "media": 3.0,
         "posicao": 4
       },
       {
         "equipe": "Atlântico 021",
-        "jogos": 5,
-        "gols_sofridos": 15,
-        "media": 3.0,
+        "jogos": 6,
+        "gols_sofridos": 20,
+        "media": 3.3333,
         "posicao": 5
       },
       {
@@ -215,7 +215,7 @@
         "posicao": 8
       }
     ],
-    "consultado_em": "2026-11-29T20:40:04.598158+00:00",
+    "consultado_em": "2026-11-30T01:09:54.793539+00:00",
     "modo": "online",
     "status": "ok"
   },
@@ -269,7 +269,7 @@
         "posicao": 4
       }
     ],
-    "consultado_em": "2026-11-29T20:40:06.081625+00:00",
+    "consultado_em": "2026-11-30T01:09:55.573585+00:00",
     "modo": "online",
     "status": "ok"
   },
@@ -344,7 +344,7 @@
         "posicao": 7
       }
     ],
-    "consultado_em": "2026-11-29T20:40:07.480411+00:00",
+    "consultado_em": "2026-11-30T01:09:56.347811+00:00",
     "modo": "online",
     "status": "ok"
   }
