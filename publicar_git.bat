@@ -1,4 +1,9 @@
 @echo off
+if not "%1"=="MAX" (
+    start "" /max "%~f0" MAX
+    exit /b
+)
+@echo off
 setlocal DisableDelayedExpansion
 cd /d "%~dp0"
 echo ========================================

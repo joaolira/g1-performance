@@ -8,7 +8,10 @@
     "criterio": "gc",
     "fase": "Fase classificatória",
     "grupos_esperados": 4,
-    "equipes_esperadas": 20
+    "equipes_esperadas": 20,
+    "fonte_status": "https://www.futsalrj.com.br/index.php/campeonatos/competicoes/carioca-playoffs/carioca-playoff-sub11-prata",
+    "confrontos_esperados": 15,
+    "jogos_classificacao_esperados": 8
   },
   {
     "federacao": "FFSERJ",
@@ -19,7 +22,10 @@
     "criterio": "gc",
     "fase": "Fase classificatória",
     "grupos_esperados": 4,
-    "equipes_esperadas": 24
+    "equipes_esperadas": 24,
+    "fonte_status": "https://www.futsalrj.com.br/index.php/campeonatos/estadual/estadual-playoffs/estadual-playoffs-sub11-prata",
+    "confrontos_esperados": 15,
+    "jogos_classificacao_esperados": 10
   },
   {
     "federacao": "UFSERJ",
@@ -28,7 +34,8 @@
     "categoria": "Sub-11 Masculino",
     "fonte": "https://www.ufserj.com.br/futsal/campeonato-carioca-de-futsal-de-base/1-edicao-ano-2026/5641/categoria/sub-11-masculino/21056/estatisticas/defesa",
     "criterio": "media",
-    "fase": "Ranking oficial"
+    "fase": "Ranking oficial",
+    "fonte_status": "https://www.ufserj.com.br/futsal/campeonato-carioca-de-futsal-de-base/1-edicao-ano-2026/5641/categoria/sub-11-masculino/21056"
   },
   {
     "federacao": "UFSERJ",
@@ -37,7 +44,8 @@
     "categoria": "Sub-11 Masculino",
     "fonte": "https://www.ufserj.com.br/futsal/copa-rio-de-futsal/1-edicao-ano-2026/5638/categoria/sub-11-masculino/21048/estatisticas/defesa",
     "criterio": "media",
-    "fase": "Ranking oficial"
+    "fase": "Ranking oficial",
+    "fonte_status": "https://www.ufserj.com.br/futsal/copa-rio-de-futsal/1-edicao-ano-2026/5638/categoria/sub-11-masculino/21048"
   },
   {
     "federacao": "UFSERJ",
@@ -46,7 +54,12 @@
     "categoria": "Sub-11 Masculino",
     "fonte": "https://www.ufserj.com.br/futsal/copa-uniao-de-futsal/1-edicao-ano-2026/5463/categoria/sub-11-masculino/20331/estatisticas/defesa",
     "criterio": "media",
-    "fase": "Ranking oficial"
+    "fase": "Ranking oficial",
+    "fonte_status": "https://www.ufserj.com.br/futsal/copa-uniao-de-futsal/1-edicao-ano-2026/5463/categoria/sub-11-masculino/20331",
+    "finais_esperadas": [
+      "Final Série Ouro",
+      "Final Série Prata"
+    ]
   },
   {
     "federacao": "UFSERJ",
@@ -55,6 +68,7 @@
     "categoria": "Sub-11 Masculino",
     "fonte": "https://www.ufserj.com.br/futsal/campeonato-estadual-de-futsal-de-base/1-edicao-ano-2026/5387/categoria/sub-11-masculino/20066/estatisticas/defesa",
     "criterio": "media",
-    "fase": "Ranking oficial"
+    "fase": "Ranking oficial",
+    "fonte_status": "https://www.ufserj.com.br/futsal/campeonato-estadual-de-futsal-de-base/1-edicao-ano-2026/5387/categoria/sub-11-masculino/20066"
   }
 ]

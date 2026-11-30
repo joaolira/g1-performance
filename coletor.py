@@ -1,3 +1,4 @@
+from ciclo import parse_status
 import truststore
 truststore.inject_into_ssl()
 import json, re, sys, os
@@ -87,6 +88,23 @@ def main():
             d=dict(previous.get(config['fonte'],config)); d.update(status='desatualizado' if d.get('ranking') else 'indisponivel',tentativa_em=now)
             if d.get('ranking'): d['equipes']=tracked(d['ranking'],config)
             print('AVISO:',config['campeonato'],str(e),file=sys.stderr)
+        d.update(config)
+        try:
+            response=requests.get(config['fonte_status'],timeout=(10,40),headers={'User-Agent':'G1Performance/2.0 (consulta estatistica publica)'})
+            response.raise_for_status()
+            lifecycle=parse_status(response.text,config)
+            d.update(lifecycle,ultima_verificacao_status=now,status_consulta_campeonato='ok')
+        except Exception as e:
+            d.update(status_campeonato='indeterminado',fase_atual=None,encerrado_em=None,campeao=None,vice_campeao=None,finais=[],status_consulta_campeonato='indisponivel',tentativa_status_em=now)
+            print('AVISO STATUS:',config['campeonato'],str(e),file=sys.stderr)
+        d['status_indicadores']='indeterminado'
+        if d.get('status')=='ok':
+            if config['federacao']=='FFSERJ':
+                if d.get('ranking') and all(r['jogos']==config['jogos_classificacao_esperados'] for r in d['ranking']): d['status_indicadores']='consolidado'
+                else: d['status_indicadores']='provisorio'
+            elif d['status_campeonato']=='encerrado': d['status_indicadores']='consolidado'
+            elif d['status_campeonato']=='em_andamento': d['status_indicadores']='provisorio'
+        print('STATUS:',config['campeonato'],d['status_campeonato'],d['status_indicadores'])
         results.append(d)
     if not fresh: raise RuntimeError('Todas as consultas falharam; dados preservados')
     save(path,results)

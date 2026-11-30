@@ -1,3 +1,28 @@
+# Arquivos de backup
+*.bak
+
+# Arquivos temporarios
+*.tmp
+*.temp
+
+# Cache do Python
+__pycache__/
+*.pyc
+
+# Ambiente virtual Python
+.venv/
+venv/
+
+# Arquivos de log
+*.log
+
+# Configuracoes sensiveis
+.env
+
+# Arquivos do Windows
+Thumbs.db
+Desktop.ini
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]

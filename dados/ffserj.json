@@ -9,6 +9,9 @@
     "fase": "Fase classificatória",
     "grupos_esperados": 4,
     "equipes_esperadas": 20,
+    "fonte_status": "https://www.futsalrj.com.br/index.php/campeonatos/competicoes/carioca-playoffs/carioca-playoff-sub11-prata",
+    "confrontos_esperados": 15,
+    "jogos_classificacao_esperados": 8,
     "total_equipes": 20,
     "equipes": [
       {
@@ -184,9 +187,20 @@
         "posicao": 20
       }
     ],
-    "consultado_em": "2026-11-29T19:45:04.232067+00:00",
+    "consultado_em": "2026-11-30T13:20:42.633061+00:00",
     "modo": "online",
-    "status": "ok"
+    "status": "ok",
+    "status_campeonato": "encerrado",
+    "fase_atual": "Final",
+    "encerrado_em": "2026-07-26",
+    "campeao": "BARRA FUTSAL",
+    "vice_campeao": "RIO ESPORTE",
+    "finais": [],
+    "confrontos_playoffs": 15,
+    "confrontos_encerrados": 15,
+    "ultima_verificacao_status": "2026-11-30T13:20:42.633061+00:00",
+    "status_consulta_campeonato": "ok",
+    "status_indicadores": "consolidado"
   },
   {
     "federacao": "FFSERJ",
@@ -198,6 +212,9 @@
     "fase": "Fase classificatória",
     "grupos_esperados": 4,
     "equipes_esperadas": 24,
+    "fonte_status": "https://www.futsalrj.com.br/index.php/campeonatos/estadual/estadual-playoffs/estadual-playoffs-sub11-prata",
+    "confrontos_esperados": 15,
+    "jogos_classificacao_esperados": 10,
     "total_equipes": 24,
     "equipes": [
       {
@@ -405,8 +422,19 @@
         "posicao": 24
       }
     ],
-    "consultado_em": "2026-11-29T19:45:06.065430+00:00",
+    "consultado_em": "2026-11-30T13:24:55.608246+00:00",
     "modo": "online",
-    "status": "ok"
+    "status": "ok",
+    "status_campeonato": "em_andamento",
+    "fase_atual": "SEMIFINAL",
+    "encerrado_em": null,
+    "campeao": null,
+    "vice_campeao": null,
+    "finais": [],
+    "confrontos_playoffs": 15,
+    "confrontos_encerrados": 12,
+    "ultima_verificacao_status": "2026-11-30T13:24:55.608246+00:00",
+    "status_consulta_campeonato": "ok",
+    "status_indicadores": "consolidado"
   }
 ]

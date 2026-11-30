@@ -1,0 +1,81 @@
+[
+  {
+    "campeonato": "Campeonato Carioca — Série Prata",
+    "status_campeonato": "encerrado",
+    "fase_atual": "Final",
+    "encerrado_em": "2026-07-26",
+    "campeao": "BARRA FUTSAL",
+    "vice_campeao": "RIO ESPORTE",
+    "finais": [],
+    "confrontos_playoffs": 15,
+    "confrontos_encerrados": 15
+  },
+  {
+    "campeonato": "Campeonato Estadual — Série Prata",
+    "status_campeonato": "em_andamento",
+    "fase_atual": "SEMIFINAL",
+    "encerrado_em": null,
+    "campeao": null,
+    "vice_campeao": null,
+    "finais": [],
+    "confrontos_playoffs": 15,
+    "confrontos_encerrados": 12
+  },
+  {
+    "campeonato": "Campeonato Carioca de Futsal de Base",
+    "status_campeonato": "em_andamento",
+    "fase_atual": "Quartas de Final",
+    "encerrado_em": null,
+    "campeao": null,
+    "vice_campeao": null,
+    "finais": []
+  },
+  {
+    "campeonato": "Copa Rio de Futsal",
+    "status_campeonato": "indeterminado",
+    "fase_atual": null,
+    "encerrado_em": null,
+    "campeao": null,
+    "vice_campeao": null,
+    "finais": []
+  },
+  {
+    "campeonato": "Copa União de Futsal",
+    "status_campeonato": "encerrado",
+    "fase_atual": "Final com disputa de 3º Lugar",
+    "encerrado_em": "2026-11-02",
+    "campeao": null,
+    "vice_campeao": null,
+    "finais": [
+      {
+        "serie": "Final Série Ouro",
+        "campeao": "CTAP",
+        "vice_campeao": "2K Sports",
+        "data": "2026-11-02",
+        "placar": [
+          "0",
+          "4"
+        ]
+      },
+      {
+        "serie": "Final Série Prata",
+        "campeao": "Atlântico 021",
+        "vice_campeao": "Hebraica Futsal",
+        "data": "2026-11-02",
+        "placar": [
+          "6",
+          "5"
+        ]
+      }
+    ]
+  },
+  {
+    "campeonato": "Campeonato Estadual de Futsal de Base",
+    "status_campeonato": "em_andamento",
+    "fase_atual": "Semi Final",
+    "encerrado_em": null,
+    "campeao": null,
+    "vice_campeao": null,
+    "finais": []
+  }
+]

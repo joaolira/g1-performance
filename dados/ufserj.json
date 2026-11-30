@@ -7,6 +7,7 @@
     "fonte": "https://www.ufserj.com.br/futsal/campeonato-carioca-de-futsal-de-base/1-edicao-ano-2026/5641/categoria/sub-11-masculino/21056/estatisticas/defesa",
     "criterio": "media",
     "fase": "Ranking oficial",
+    "fonte_status": "https://www.ufserj.com.br/futsal/campeonato-carioca-de-futsal-de-base/1-edicao-ano-2026/5641/categoria/sub-11-masculino/21056",
     "total_equipes": 16,
     "equipes": [
       {
@@ -133,9 +134,18 @@
         "posicao": 16
       }
     ],
-    "consultado_em": "2026-11-30T13:54:46.045172+00:00",
+    "consultado_em": "2026-11-30T13:24:36.957232+00:00",
     "modo": "online",
-    "status": "ok"
+    "status": "ok",
+    "status_campeonato": "em_andamento",
+    "fase_atual": "Quartas de Final",
+    "encerrado_em": null,
+    "campeao": null,
+    "vice_campeao": null,
+    "finais": [],
+    "ultima_verificacao_status": "2026-11-30T13:24:36.957232+00:00",
+    "status_consulta_campeonato": "ok",
+    "status_indicadores": "provisorio"
   },
   {
     "federacao": "UFSERJ",
@@ -145,6 +155,7 @@
     "fonte": "https://www.ufserj.com.br/futsal/copa-rio-de-futsal/1-edicao-ano-2026/5638/categoria/sub-11-masculino/21048/estatisticas/defesa",
     "criterio": "media",
     "fase": "Ranking oficial",
+    "fonte_status": "https://www.ufserj.com.br/futsal/copa-rio-de-futsal/1-edicao-ano-2026/5638/categoria/sub-11-masculino/21048",
     "total_equipes": 8,
     "equipes": [
       {
@@ -215,9 +226,18 @@
         "posicao": 8
       }
     ],
-    "consultado_em": "2026-11-30T13:54:46.649763+00:00",
+    "consultado_em": "2026-11-30T13:24:41.170826+00:00",
     "modo": "online",
-    "status": "ok"
+    "status": "ok",
+    "status_campeonato": "indeterminado",
+    "fase_atual": null,
+    "encerrado_em": null,
+    "campeao": null,
+    "vice_campeao": null,
+    "finais": [],
+    "ultima_verificacao_status": "2026-11-30T13:24:41.170826+00:00",
+    "status_consulta_campeonato": "ok",
+    "status_indicadores": "indeterminado"
   },
   {
     "federacao": "UFSERJ",
@@ -227,6 +247,11 @@
     "fonte": "https://www.ufserj.com.br/futsal/copa-uniao-de-futsal/1-edicao-ano-2026/5463/categoria/sub-11-masculino/20331/estatisticas/defesa",
     "criterio": "media",
     "fase": "Ranking oficial",
+    "fonte_status": "https://www.ufserj.com.br/futsal/copa-uniao-de-futsal/1-edicao-ano-2026/5463/categoria/sub-11-masculino/20331",
+    "finais_esperadas": [
+      "Final Série Ouro",
+      "Final Série Prata"
+    ],
     "total_equipes": 4,
     "equipes": [
       {
@@ -269,9 +294,39 @@
         "posicao": 4
       }
     ],
-    "consultado_em": "2026-11-30T13:54:47.327079+00:00",
+    "consultado_em": "2026-11-30T13:20:25.540951+00:00",
     "modo": "online",
-    "status": "ok"
+    "status": "ok",
+    "status_campeonato": "encerrado",
+    "fase_atual": "Final com disputa de 3º Lugar",
+    "encerrado_em": "2026-11-02",
+    "campeao": null,
+    "vice_campeao": null,
+    "finais": [
+      {
+        "serie": "Final Série Ouro",
+        "campeao": "CTAP",
+        "vice_campeao": "2K Sports",
+        "data": "2026-11-02",
+        "placar": [
+          "0",
+          "4"
+        ]
+      },
+      {
+        "serie": "Final Série Prata",
+        "campeao": "Atlântico 021",
+        "vice_campeao": "Hebraica Futsal",
+        "data": "2026-11-02",
+        "placar": [
+          "6",
+          "5"
+        ]
+      }
+    ],
+    "ultima_verificacao_status": "2026-11-30T13:20:25.540951+00:00",
+    "status_consulta_campeonato": "ok",
+    "status_indicadores": "consolidado"
   },
   {
     "federacao": "UFSERJ",
@@ -281,6 +336,7 @@
     "fonte": "https://www.ufserj.com.br/futsal/campeonato-estadual-de-futsal-de-base/1-edicao-ano-2026/5387/categoria/sub-11-masculino/20066/estatisticas/defesa",
     "criterio": "media",
     "fase": "Ranking oficial",
+    "fonte_status": "https://www.ufserj.com.br/futsal/campeonato-estadual-de-futsal-de-base/1-edicao-ano-2026/5387/categoria/sub-11-masculino/20066",
     "total_equipes": 7,
     "equipes": [
       {
@@ -344,8 +400,17 @@
         "posicao": 7
       }
     ],
-    "consultado_em": "2026-11-30T13:54:47.792947+00:00",
+    "consultado_em": "2026-11-30T13:24:44.170435+00:00",
     "modo": "online",
-    "status": "ok"
+    "status": "ok",
+    "status_campeonato": "em_andamento",
+    "fase_atual": "Semi Final",
+    "encerrado_em": null,
+    "campeao": null,
+    "vice_campeao": null,
+    "finais": [],
+    "ultima_verificacao_status": "2026-11-30T13:24:44.170435+00:00",
+    "status_consulta_campeonato": "ok",
+    "status_indicadores": "provisorio"
   }
 ]
