@@ -63,6 +63,19 @@ def parse(html, config):
     raise ValueError('Tabela de defesa não encontrada')
 def save(path,obj):
     temp=path.with_suffix('.tmp'); temp.write_text(json.dumps(obj,ensure_ascii=False,indent=2),encoding='utf-8'); os.replace(temp,path)
+def deve_coletar(config, anterior, agora, forcar=False):
+    if forcar or not anterior or any(anterior.get(k)!=v for k,v in config.items()): return True
+    if not anterior.get('ranking') or any(anterior.get(k)!='ok' for k in ('status','status_consulta_campeonato')): return True
+    if anterior.get('status_campeonato')!='encerrado' or anterior.get('status_indicadores')!='consolidado': return True
+    try:
+        fim=datetime.fromisoformat(anterior['encerrado_em']).date()
+        idade=(agora.date()-fim).days
+        ultima=min(datetime.fromisoformat(anterior[k]) for k in ('consultado_em','ultima_verificacao_status'))
+        horas=(agora-ultima).total_seconds()/3600
+        if idade<0 or horas<0: return True
+        return idade<=7 and horas>=24
+    except (ValueError, TypeError, KeyError): return True
+
 def main():
     configs=json.loads((ROOT/'competicoes.json').read_text(encoding='utf-8'))
     federacao='FFSERJ' if '--ffserj' in sys.argv else 'UFSERJ'
@@ -76,9 +89,16 @@ def main():
     previous=json.loads(fallback.read_text(encoding='utf-8')) if fallback.exists() else []
     if isinstance(previous,dict): previous=[previous]
     previous={d['fonte']:d for d in previous}
-    results=[]; fresh=[]
+    results=[]; fresh=[]; tentadas=0
     for config in configs:
-        now=datetime.now(timezone.utc).isoformat()
+        agora=datetime.now(timezone.utc)
+        anterior=previous.get(config['fonte'])
+        if not deve_coletar(config, anterior, agora, '--forcar' in sys.argv):
+            results.append(anterior)
+            print('PULADO:',config['campeonato'],'encerrado; dados preservados')
+            continue
+        tentadas+=1
+        now=agora.isoformat()
         try:
             response=requests.get(config['fonte'],timeout=(10,40),headers={'User-Agent':'G1Performance/2.0 (consulta estatistica publica)'})
             response.raise_for_status()
@@ -106,6 +126,9 @@ def main():
             elif d['status_campeonato']=='em_andamento': d['status_indicadores']='provisorio'
         print('STATUS:',config['campeonato'],d['status_campeonato'],d['status_indicadores'])
         results.append(d)
+    if not tentadas:
+        print("Nenhuma coleta necessaria; dados preservados")
+        return
     if not fresh: raise RuntimeError('Todas as consultas falharam; dados preservados')
     save(path,results)
     hist=folder/'historico'/federacao.lower(); hist.mkdir(parents=True,exist_ok=True)
