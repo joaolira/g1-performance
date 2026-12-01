@@ -134,7 +134,7 @@
         "posicao": 16
       }
     ],
-    "consultado_em": "2026-12-01T04:46:42.444002+00:00",
+    "consultado_em": "2026-12-01T23:58:06.545764+00:00",
     "modo": "online",
     "status": "ok",
     "status_campeonato": "em_andamento",
@@ -143,7 +143,7 @@
     "campeao": null,
     "vice_campeao": null,
     "finais": [],
-    "ultima_verificacao_status": "2026-12-01T04:46:42.444002+00:00",
+    "ultima_verificacao_status": "2026-12-01T23:58:06.545764+00:00",
     "status_consulta_campeonato": "ok",
     "status_indicadores": "provisorio"
   },
@@ -226,7 +226,7 @@
         "posicao": 8
       }
     ],
-    "consultado_em": "2026-12-01T04:46:46.599531+00:00",
+    "consultado_em": "2026-12-01T23:58:09.032242+00:00",
     "modo": "online",
     "status": "ok",
     "status_campeonato": "indeterminado",
@@ -235,7 +235,7 @@
     "campeao": null,
     "vice_campeao": null,
     "finais": [],
-    "ultima_verificacao_status": "2026-12-01T04:46:46.599531+00:00",
+    "ultima_verificacao_status": "2026-12-01T23:58:09.032242+00:00",
     "status_consulta_campeonato": "ok",
     "status_indicadores": "indeterminado"
   },
@@ -400,7 +400,7 @@
         "posicao": 7
       }
     ],
-    "consultado_em": "2026-12-01T04:46:48.710741+00:00",
+    "consultado_em": "2026-12-01T23:58:10.606989+00:00",
     "modo": "online",
     "status": "ok",
     "status_campeonato": "em_andamento",
@@ -409,7 +409,7 @@
     "campeao": null,
     "vice_campeao": null,
     "finais": [],
-    "ultima_verificacao_status": "2026-12-01T04:46:48.710741+00:00",
+    "ultima_verificacao_status": "2026-12-01T23:58:10.606989+00:00",
     "status_consulta_campeonato": "ok",
     "status_indicadores": "provisorio"
   }
