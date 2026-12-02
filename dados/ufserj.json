@@ -134,7 +134,7 @@
         "posicao": 16
       }
     ],
-    "consultado_em": "2026-12-01T23:58:06.545764+00:00",
+    "consultado_em": "2026-12-02T21:41:49.503941+00:00",
     "modo": "online",
     "status": "ok",
     "status_campeonato": "em_andamento",
@@ -143,7 +143,7 @@
     "campeao": null,
     "vice_campeao": null,
     "finais": [],
-    "ultima_verificacao_status": "2026-12-01T23:58:06.545764+00:00",
+    "ultima_verificacao_status": "2026-12-02T21:41:49.503941+00:00",
     "status_consulta_campeonato": "ok",
     "status_indicadores": "provisorio"
   },
@@ -226,18 +226,18 @@
         "posicao": 8
       }
     ],
-    "consultado_em": "2026-12-01T23:58:09.032242+00:00",
+    "consultado_em": "2026-12-02T21:41:52.816199+00:00",
     "modo": "online",
     "status": "ok",
-    "status_campeonato": "indeterminado",
-    "fase_atual": null,
+    "status_campeonato": "em_andamento",
+    "fase_atual": "Semi Final",
     "encerrado_em": null,
     "campeao": null,
     "vice_campeao": null,
     "finais": [],
-    "ultima_verificacao_status": "2026-12-01T23:58:09.032242+00:00",
+    "ultima_verificacao_status": "2026-12-02T21:41:52.816199+00:00",
     "status_consulta_campeonato": "ok",
-    "status_indicadores": "indeterminado"
+    "status_indicadores": "provisorio"
   },
   {
     "federacao": "UFSERJ",
@@ -344,24 +344,24 @@
         "jogos": 13,
         "gols_sofridos": 38,
         "media": 2.9231,
-        "posicao": 2,
+        "posicao": 1,
         "clube": "Boqueirão",
-        "melhor_defesa": false
+        "melhor_defesa": true
       }
     ],
     "ranking": [
-      {
-        "equipe": "Rio Esporte",
-        "jogos": 12,
-        "gols_sofridos": 35,
-        "media": 2.9167,
-        "posicao": 1
-      },
       {
         "equipe": "Boqueirão do Passeio",
         "jogos": 13,
         "gols_sofridos": 38,
         "media": 2.9231,
+        "posicao": 1
+      },
+      {
+        "equipe": "Rio Esporte",
+        "jogos": 13,
+        "gols_sofridos": 40,
+        "media": 3.0769,
         "posicao": 2
       },
       {
@@ -380,9 +380,9 @@
       },
       {
         "equipe": "FCD/BPCC",
-        "jogos": 12,
-        "gols_sofridos": 45,
-        "media": 3.75,
+        "jogos": 13,
+        "gols_sofridos": 50,
+        "media": 3.8462,
         "posicao": 5
       },
       {
@@ -400,7 +400,7 @@
         "posicao": 7
       }
     ],
-    "consultado_em": "2026-12-01T23:58:10.606989+00:00",
+    "consultado_em": "2026-12-02T21:41:55.097590+00:00",
     "modo": "online",
     "status": "ok",
     "status_campeonato": "em_andamento",
@@ -409,7 +409,7 @@
     "campeao": null,
     "vice_campeao": null,
     "finais": [],
-    "ultima_verificacao_status": "2026-12-01T23:58:10.606989+00:00",
+    "ultima_verificacao_status": "2026-12-02T21:41:55.097590+00:00",
     "status_consulta_campeonato": "ok",
     "status_indicadores": "provisorio"
   }
