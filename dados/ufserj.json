@@ -134,7 +134,7 @@
         "posicao": 16
       }
     ],
-    "consultado_em": "2026-12-02T21:41:49.503941+00:00",
+    "consultado_em": "2026-12-03T21:36:03.870111+00:00",
     "modo": "online",
     "status": "ok",
     "status_campeonato": "em_andamento",
@@ -143,8 +143,14 @@
     "campeao": null,
     "vice_campeao": null,
     "finais": [],
-    "ultima_verificacao_status": "2026-12-02T21:41:49.503941+00:00",
+    "ultima_verificacao_status": "2026-12-03T21:36:03.870111+00:00",
     "status_consulta_campeonato": "ok",
+    "diagnostico_ranking": {
+      "equipes_classificacao": 16,
+      "equipes_ranking": 16,
+      "ausentes_no_ranking": [],
+      "somente_no_ranking": []
+    },
     "status_indicadores": "provisorio"
   },
   {
@@ -226,7 +232,7 @@
         "posicao": 8
       }
     ],
-    "consultado_em": "2026-12-02T21:41:52.816199+00:00",
+    "consultado_em": "2026-12-03T21:36:09.636589+00:00",
     "modo": "online",
     "status": "ok",
     "status_campeonato": "em_andamento",
@@ -235,8 +241,14 @@
     "campeao": null,
     "vice_campeao": null,
     "finais": [],
-    "ultima_verificacao_status": "2026-12-02T21:41:52.816199+00:00",
+    "ultima_verificacao_status": "2026-12-03T21:36:09.636589+00:00",
     "status_consulta_campeonato": "ok",
+    "diagnostico_ranking": {
+      "equipes_classificacao": 8,
+      "equipes_ranking": 8,
+      "ausentes_no_ranking": [],
+      "somente_no_ranking": []
+    },
     "status_indicadores": "provisorio"
   },
   {
@@ -400,7 +412,7 @@
         "posicao": 7
       }
     ],
-    "consultado_em": "2026-12-02T21:41:55.097590+00:00",
+    "consultado_em": "2026-12-03T21:36:11.665964+00:00",
     "modo": "online",
     "status": "ok",
     "status_campeonato": "em_andamento",
@@ -409,8 +421,14 @@
     "campeao": null,
     "vice_campeao": null,
     "finais": [],
-    "ultima_verificacao_status": "2026-12-02T21:41:55.097590+00:00",
+    "ultima_verificacao_status": "2026-12-03T21:36:11.665964+00:00",
     "status_consulta_campeonato": "ok",
+    "diagnostico_ranking": {
+      "equipes_classificacao": 7,
+      "equipes_ranking": 7,
+      "ausentes_no_ranking": [],
+      "somente_no_ranking": []
+    },
     "status_indicadores": "provisorio"
   }
 ]
