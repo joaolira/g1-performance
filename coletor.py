@@ -22,6 +22,10 @@ def score(r, config):
 
 def tracked(rows, config):
     best=min(score(r,config) for r in rows)
+    chosen=config.get('equipe_acompanhada','').strip()
+    if chosen:
+        matches=[r for r in rows if r['equipe'].strip().casefold()==chosen.casefold()]
+        return [dict(r,clube=club(r['equipe']) or r['equipe'],melhor_defesa=score(r,config)==best) for r in matches]
     return [dict(r,clube=club(r['equipe']),melhor_defesa=score(r,config)==best) for r in rows if club(r['equipe'])]
 
 def parse_ffserj(html, config):
@@ -61,6 +65,15 @@ def parse(html, config):
         if len(rows)<2 or len({r['equipe'] for r in rows})!=len(rows) or any(a['media']>b['media'] for a,b in zip(rows,rows[1:])): raise ValueError('Ranking inválido')
         return dict(config,total_equipes=len(rows),equipes=tracked(rows,config),ranking=rows)
     raise ValueError('Tabela de defesa não encontrada')
+def diagnostico_ufserj(html, ranking):
+    soup=BeautifulSoup(html,'html.parser')
+    groups=[t for t in soup.select('table') if t.select_one('thead .classificacao-equipe') and t.select_one('tbody td.team')]
+    def norm(n): return ' '.join(n.lstrip().lstrip('*').split()).casefold()
+    inscritos={norm(x.get_text(' ',strip=True)):x.get_text(' ',strip=True) for t in groups for x in t.select('tbody td.team')}
+    classificados={norm(r['equipe']):r['equipe'] for r in ranking}
+    if not inscritos: return None
+    return dict(equipes_classificacao=len(inscritos),equipes_ranking=len(classificados),ausentes_no_ranking=[inscritos[k] for k in sorted(inscritos.keys()-classificados.keys())],somente_no_ranking=[classificados[k] for k in sorted(classificados.keys()-inscritos.keys())])
+
 def save(path,obj):
     temp=path.with_suffix('.tmp'); temp.write_text(json.dumps(obj,ensure_ascii=False,indent=2),encoding='utf-8'); os.replace(temp,path)
 def deve_coletar(config, anterior, agora, forcar=False):
@@ -77,7 +90,9 @@ def deve_coletar(config, anterior, agora, forcar=False):
     except (ValueError, TypeError, KeyError): return True
 
 def main():
-    configs=json.loads((ROOT/'competicoes.json').read_text(encoding='utf-8'))
+    configs=json.loads((ROOT/('competicoes.rascunho.json' if '--rascunho' in sys.argv and (ROOT/'competicoes.rascunho.json').exists() else 'competicoes.json')).read_text(encoding='utf-8'))
+    from manutencao import validate, KEYS
+    validate(configs)
     federacao='FFSERJ' if '--ffserj' in sys.argv else 'UFSERJ'
     configs=[c for c in configs if c['federacao']==federacao]
     test='--teste' in sys.argv
@@ -93,6 +108,10 @@ def main():
     for config in configs:
         agora=datetime.now(timezone.utc)
         anterior=previous.get(config['fonte'])
+        if config.get('ativo') is False or (federacao=='FFSERJ' and any(k not in config for k in KEYS)):
+            print('PENDENTE OU INATIVO:',config['campeonato'])
+            if anterior: results.append(anterior)
+            continue
         if not deve_coletar(config, anterior, agora, '--forcar' in sys.argv):
             results.append(anterior)
             print('PULADO:',config['campeonato'],'encerrado; dados preservados')
@@ -114,6 +133,14 @@ def main():
             response.raise_for_status()
             lifecycle=parse_status(response.text,config)
             d.update(lifecycle,ultima_verificacao_status=now,status_consulta_campeonato='ok')
+            if federacao=='UFSERJ' and d.get('status')=='ok':
+                d.pop('diagnostico_ranking',None)
+                diag=diagnostico_ufserj(response.text,d['ranking'])
+                if diag:
+                    d['diagnostico_ranking']=diag
+                    if diag['ausentes_no_ranking'] or diag['somente_no_ranking']:
+                        print('DIAGNOSTICO:',config['campeonato'],json.dumps(diag,ensure_ascii=False))
+
         except Exception as e:
             d.update(status_campeonato='indeterminado',fase_atual=None,encerrado_em=None,campeao=None,vice_campeao=None,finais=[],status_consulta_campeonato='indisponivel',tentativa_status_em=now)
             print('AVISO STATUS:',config['campeonato'],str(e),file=sys.stderr)
@@ -130,6 +157,8 @@ def main():
         print("Nenhuma coleta necessaria; dados preservados")
         return
     if not fresh: raise RuntimeError('Todas as consultas falharam; dados preservados')
+    # Preserva competições removidas do cadastro nesta homologação.
+    results.extend(d for key,d in previous.items() if key not in {r['fonte'] for r in results})
     save(path,results)
     hist=folder/'historico'/federacao.lower(); hist.mkdir(parents=True,exist_ok=True)
     save(hist/(datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%S%fZ')+'.json'),fresh)

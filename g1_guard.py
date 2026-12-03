@@ -47,7 +47,7 @@ def main():
         try:
             member=B(); require(injob(current(),h,C.byref(member))); return 0 if member.value else 2
         finally:close(h)
-    mode=sys.argv[1]; worker={'publicador':'publicar_git_worker.bat','ffserj':'atualizar_ffserj_worker.bat'}[mode]
+    mode=sys.argv[1]; worker={'publicador':'publicar_git_worker.bat','ffserj':'atualizar_ffserj_worker.bat','manutencao':'manutencao_worker.bat','teste':'teste_worker.bat'}[mode]
     prod={'https://github.com/joaolira/g1-performance.git','https://github.com/joaolira/g1-performance','git@github.com:joaolira/g1-performance.git'}
     try: urls=[git('remote','get-url','origin'),git('remote','get-url','--push','origin')]
     except subprocess.CalledProcessError: urls=[]
