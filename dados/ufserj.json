@@ -43,49 +43,49 @@
         "posicao": 3
       },
       {
-        "equipe": "Irajá AC/1001 Auto Peças",
+        "equipe": "Mello T.C./ACF7",
         "jogos": 6,
         "gols_sofridos": 11,
         "media": 1.8333,
         "posicao": 4
       },
       {
-        "equipe": "Mello T.C./ACF7",
-        "jogos": 6,
-        "gols_sofridos": 11,
-        "media": 1.8333,
-        "posicao": 5
-      },
-      {
         "equipe": "Grau 10 Futsal",
         "jogos": 6,
         "gols_sofridos": 12,
         "media": 2.0,
-        "posicao": 6
+        "posicao": 5
       },
       {
         "equipe": "FCD/BPCC",
         "jogos": 6,
         "gols_sofridos": 13,
         "media": 2.1667,
+        "posicao": 6
+      },
+      {
+        "equipe": "Irajá AC/1001 Auto Peças",
+        "jogos": 7,
+        "gols_sofridos": 17,
+        "media": 2.4286,
         "posicao": 7
+      },
+      {
+        "equipe": "Penha E.C.",
+        "jogos": 7,
+        "gols_sofridos": 19,
+        "media": 2.7143,
+        "posicao": 8
       },
       {
         "equipe": "Duque de Caxias FC",
         "jogos": 6,
         "gols_sofridos": 17,
         "media": 2.8333,
-        "posicao": 8
-      },
-      {
-        "equipe": "Ascaer",
-        "jogos": 6,
-        "gols_sofridos": 19,
-        "media": 3.1667,
         "posicao": 9
       },
       {
-        "equipe": "Penha E.C.",
+        "equipe": "Ascaer",
         "jogos": 6,
         "gols_sofridos": 19,
         "media": 3.1667,
@@ -134,7 +134,7 @@
         "posicao": 16
       }
     ],
-    "consultado_em": "2026-12-04T19:46:36.156011+00:00",
+    "consultado_em": "2026-12-05T02:30:27.738521+00:00",
     "modo": "online",
     "status": "ok",
     "status_campeonato": "em_andamento",
@@ -143,7 +143,7 @@
     "campeao": null,
     "vice_campeao": null,
     "finais": [],
-    "ultima_verificacao_status": "2026-12-04T19:46:36.156011+00:00",
+    "ultima_verificacao_status": "2026-12-05T02:30:27.738521+00:00",
     "status_consulta_campeonato": "ok",
     "diagnostico_ranking": {
       "equipes_classificacao": 16,
@@ -232,7 +232,7 @@
         "posicao": 8
       }
     ],
-    "consultado_em": "2026-12-04T19:46:40.588266+00:00",
+    "consultado_em": "2026-12-05T02:30:34.820646+00:00",
     "modo": "online",
     "status": "ok",
     "status_campeonato": "em_andamento",
@@ -241,7 +241,7 @@
     "campeao": null,
     "vice_campeao": null,
     "finais": [],
-    "ultima_verificacao_status": "2026-12-04T19:46:40.588266+00:00",
+    "ultima_verificacao_status": "2026-12-05T02:30:34.820646+00:00",
     "status_consulta_campeonato": "ok",
     "diagnostico_ranking": {
       "equipes_classificacao": 8,
@@ -412,7 +412,7 @@
         "posicao": 7
       }
     ],
-    "consultado_em": "2026-12-04T19:46:42.491190+00:00",
+    "consultado_em": "2026-12-05T02:30:37.483372+00:00",
     "modo": "online",
     "status": "ok",
     "status_campeonato": "em_andamento",
@@ -421,7 +421,7 @@
     "campeao": null,
     "vice_campeao": null,
     "finais": [],
-    "ultima_verificacao_status": "2026-12-04T19:46:42.491190+00:00",
+    "ultima_verificacao_status": "2026-12-05T02:30:37.483372+00:00",
     "status_consulta_campeonato": "ok",
     "diagnostico_ranking": {
       "equipes_classificacao": 7,
