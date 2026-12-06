@@ -422,7 +422,7 @@
         "posicao": 24
       }
     ],
-    "consultado_em": "2026-12-06T12:45:04.115176+00:00",
+    "consultado_em": "2026-12-06T13:45:03.771483+00:00",
     "modo": "online",
     "status": "ok",
     "status_campeonato": "em_andamento",
@@ -433,7 +433,7 @@
     "finais": [],
     "confrontos_playoffs": 15,
     "confrontos_encerrados": 12,
-    "ultima_verificacao_status": "2026-12-06T12:45:04.115176+00:00",
+    "ultima_verificacao_status": "2026-12-06T13:45:03.771483+00:00",
     "status_consulta_campeonato": "ok",
     "status_indicadores": "consolidado"
   }
