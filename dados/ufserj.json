@@ -65,16 +65,16 @@
       },
       {
         "equipe": "Irajá AC/1001 Auto Peças",
-        "jogos": 7,
-        "gols_sofridos": 17,
-        "media": 2.4286,
+        "jogos": 8,
+        "gols_sofridos": 18,
+        "media": 2.25,
         "posicao": 7
       },
       {
         "equipe": "Penha E.C.",
-        "jogos": 7,
+        "jogos": 8,
         "gols_sofridos": 19,
-        "media": 2.7143,
+        "media": 2.375,
         "posicao": 8
       },
       {
@@ -134,7 +134,7 @@
         "posicao": 16
       }
     ],
-    "consultado_em": "2026-12-07T13:43:27.761055+00:00",
+    "consultado_em": "2026-12-08T03:37:00.407335+00:00",
     "modo": "online",
     "status": "ok",
     "status_campeonato": "em_andamento",
@@ -143,7 +143,7 @@
     "campeao": null,
     "vice_campeao": null,
     "finais": [],
-    "ultima_verificacao_status": "2026-12-07T13:43:27.761055+00:00",
+    "ultima_verificacao_status": "2026-12-08T03:37:00.407335+00:00",
     "status_consulta_campeonato": "ok",
     "diagnostico_ranking": {
       "equipes_classificacao": 16,
@@ -232,7 +232,7 @@
         "posicao": 8
       }
     ],
-    "consultado_em": "2026-12-07T13:43:33.277691+00:00",
+    "consultado_em": "2026-12-08T03:37:04.176941+00:00",
     "modo": "online",
     "status": "ok",
     "status_campeonato": "em_andamento",
@@ -241,7 +241,7 @@
     "campeao": null,
     "vice_campeao": null,
     "finais": [],
-    "ultima_verificacao_status": "2026-12-07T13:43:33.277691+00:00",
+    "ultima_verificacao_status": "2026-12-08T03:37:04.176941+00:00",
     "status_consulta_campeonato": "ok",
     "diagnostico_ranking": {
       "equipes_classificacao": 8,
@@ -412,7 +412,7 @@
         "posicao": 7
       }
     ],
-    "consultado_em": "2026-12-07T13:43:35.775506+00:00",
+    "consultado_em": "2026-12-08T03:37:05.815184+00:00",
     "modo": "online",
     "status": "ok",
     "status_campeonato": "em_andamento",
@@ -421,7 +421,7 @@
     "campeao": null,
     "vice_campeao": null,
     "finais": [],
-    "ultima_verificacao_status": "2026-12-07T13:43:35.775506+00:00",
+    "ultima_verificacao_status": "2026-12-08T03:37:05.815184+00:00",
     "status_consulta_campeonato": "ok",
     "diagnostico_ranking": {
       "equipes_classificacao": 7,
