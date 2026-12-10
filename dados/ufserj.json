@@ -12,34 +12,34 @@
     "equipes": [
       {
         "equipe": "Boqueirão do Passeio",
-        "jogos": 6,
-        "gols_sofridos": 6,
-        "media": 1.0,
-        "posicao": 1,
+        "jogos": 7,
+        "gols_sofridos": 12,
+        "media": 1.7143,
+        "posicao": 3,
         "clube": "Boqueirão",
-        "melhor_defesa": true
+        "melhor_defesa": false
       }
     ],
     "ranking": [
-      {
-        "equipe": "Boqueirão do Passeio",
-        "jogos": 6,
-        "gols_sofridos": 6,
-        "media": 1.0,
-        "posicao": 1
-      },
       {
         "equipe": "Hebraica Futsal",
         "jogos": 6,
         "gols_sofridos": 7,
         "media": 1.1667,
-        "posicao": 2
+        "posicao": 1
       },
       {
         "equipe": "Sampaio Futsal / +1 Treinin",
         "jogos": 6,
         "gols_sofridos": 7,
         "media": 1.1667,
+        "posicao": 2
+      },
+      {
+        "equipe": "Boqueirão do Passeio",
+        "jogos": 7,
+        "gols_sofridos": 12,
+        "media": 1.7143,
         "posicao": 3
       },
       {
@@ -100,9 +100,9 @@
       },
       {
         "equipe": "CT Clube das Torcidas",
-        "jogos": 6,
-        "gols_sofridos": 26,
-        "media": 4.3333,
+        "jogos": 7,
+        "gols_sofridos": 30,
+        "media": 4.2857,
         "posicao": 12
       },
       {
@@ -134,7 +134,7 @@
         "posicao": 16
       }
     ],
-    "consultado_em": "2026-12-09T15:00:37.058466+00:00",
+    "consultado_em": "2026-12-10T05:47:31.623570+00:00",
     "modo": "online",
     "status": "ok",
     "status_campeonato": "em_andamento",
@@ -143,7 +143,7 @@
     "campeao": null,
     "vice_campeao": null,
     "finais": [],
-    "ultima_verificacao_status": "2026-12-09T15:00:37.058466+00:00",
+    "ultima_verificacao_status": "2026-12-10T05:47:31.623570+00:00",
     "status_consulta_campeonato": "ok",
     "diagnostico_ranking": {
       "equipes_classificacao": 16,
@@ -232,7 +232,7 @@
         "posicao": 8
       }
     ],
-    "consultado_em": "2026-12-09T15:00:43.000755+00:00",
+    "consultado_em": "2026-12-10T05:47:34.689401+00:00",
     "modo": "online",
     "status": "ok",
     "status_campeonato": "em_andamento",
@@ -241,7 +241,7 @@
     "campeao": null,
     "vice_campeao": null,
     "finais": [],
-    "ultima_verificacao_status": "2026-12-09T15:00:43.000755+00:00",
+    "ultima_verificacao_status": "2026-12-10T05:47:34.689401+00:00",
     "status_consulta_campeonato": "ok",
     "diagnostico_ranking": {
       "equipes_classificacao": 8,
@@ -412,7 +412,7 @@
         "posicao": 7
       }
     ],
-    "consultado_em": "2026-12-09T15:00:46.294972+00:00",
+    "consultado_em": "2026-12-10T05:47:36.509824+00:00",
     "modo": "online",
     "status": "ok",
     "status_campeonato": "em_andamento",
@@ -421,7 +421,7 @@
     "campeao": null,
     "vice_campeao": null,
     "finais": [],
-    "ultima_verificacao_status": "2026-12-09T15:00:46.294972+00:00",
+    "ultima_verificacao_status": "2026-12-10T05:47:36.509824+00:00",
     "status_consulta_campeonato": "ok",
     "diagnostico_ranking": {
       "equipes_classificacao": 7,
