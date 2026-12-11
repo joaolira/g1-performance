@@ -1,0 +1,345 @@
+[
+  {
+    "federacao": "UFSERJ",
+    "campeonato": "Campeonato Carioca de Futsal de Base",
+    "temporada": 2026,
+    "categoria": "Sub-11 Masculino",
+    "fonte": "https://www.ufserj.com.br/futsal/campeonato-carioca-de-futsal-de-base/1-edicao-ano-2026/5641/categoria/sub-11-masculino/21056/estatisticas/defesa",
+    "criterio": "media",
+    "fase": "Ranking oficial",
+    "fonte_status": "https://www.ufserj.com.br/futsal/campeonato-carioca-de-futsal-de-base/1-edicao-ano-2026/5641/categoria/sub-11-masculino/21056",
+    "total_equipes": 16,
+    "equipes": [
+      {
+        "equipe": "Boqueirão do Passeio",
+        "jogos": 7,
+        "gols_sofridos": 12,
+        "media": 1.7143,
+        "posicao": 3,
+        "clube": "Boqueirão",
+        "melhor_defesa": false
+      }
+    ],
+    "ranking": [
+      {
+        "equipe": "Hebraica Futsal",
+        "jogos": 6,
+        "gols_sofridos": 7,
+        "media": 1.1667,
+        "posicao": 1
+      },
+      {
+        "equipe": "Sampaio Futsal / +1 Treinin",
+        "jogos": 6,
+        "gols_sofridos": 7,
+        "media": 1.1667,
+        "posicao": 2
+      },
+      {
+        "equipe": "Boqueirão do Passeio",
+        "jogos": 7,
+        "gols_sofridos": 12,
+        "media": 1.7143,
+        "posicao": 3
+      },
+      {
+        "equipe": "Mello T.C./ACF7",
+        "jogos": 6,
+        "gols_sofridos": 11,
+        "media": 1.8333,
+        "posicao": 4
+      },
+      {
+        "equipe": "Grau 10 Futsal",
+        "jogos": 6,
+        "gols_sofridos": 12,
+        "media": 2.0,
+        "posicao": 5
+      },
+      {
+        "equipe": "FCD/BPCC",
+        "jogos": 6,
+        "gols_sofridos": 13,
+        "media": 2.1667,
+        "posicao": 6
+      },
+      {
+        "equipe": "Irajá AC/1001 Auto Peças",
+        "jogos": 8,
+        "gols_sofridos": 18,
+        "media": 2.25,
+        "posicao": 7
+      },
+      {
+        "equipe": "Penha E.C.",
+        "jogos": 8,
+        "gols_sofridos": 19,
+        "media": 2.375,
+        "posicao": 8
+      },
+      {
+        "equipe": "Duque de Caxias FC",
+        "jogos": 6,
+        "gols_sofridos": 17,
+        "media": 2.8333,
+        "posicao": 9
+      },
+      {
+        "equipe": "Ascaer",
+        "jogos": 6,
+        "gols_sofridos": 19,
+        "media": 3.1667,
+        "posicao": 10
+      },
+      {
+        "equipe": "TS Academy",
+        "jogos": 6,
+        "gols_sofridos": 24,
+        "media": 4.0,
+        "posicao": 11
+      },
+      {
+        "equipe": "CT Clube das Torcidas",
+        "jogos": 7,
+        "gols_sofridos": 30,
+        "media": 4.2857,
+        "posicao": 12
+      },
+      {
+        "equipe": "Bangu A.C.",
+        "jogos": 6,
+        "gols_sofridos": 27,
+        "media": 4.5,
+        "posicao": 13
+      },
+      {
+        "equipe": "Atl. Rocha Miranda",
+        "jogos": 6,
+        "gols_sofridos": 28,
+        "media": 4.6667,
+        "posicao": 14
+      },
+      {
+        "equipe": "Casa de España/Mister RP",
+        "jogos": 6,
+        "gols_sofridos": 34,
+        "media": 5.6667,
+        "posicao": 15
+      },
+      {
+        "equipe": "Gaviões de Ouro",
+        "jogos": 6,
+        "gols_sofridos": 42,
+        "media": 7.0,
+        "posicao": 16
+      }
+    ],
+    "consultado_em": "2026-12-11T12:06:55.238682+00:00",
+    "modo": "online",
+    "status": "ok",
+    "status_campeonato": "em_andamento",
+    "fase_atual": "Quartas de Final",
+    "encerrado_em": null,
+    "campeao": null,
+    "vice_campeao": null,
+    "finais": [],
+    "ultima_verificacao_status": "2026-12-11T12:06:55.238682+00:00",
+    "status_consulta_campeonato": "ok",
+    "diagnostico_ranking": {
+      "equipes_classificacao": 16,
+      "equipes_ranking": 16,
+      "ausentes_no_ranking": [],
+      "somente_no_ranking": []
+    },
+    "status_indicadores": "provisorio"
+  },
+  {
+    "federacao": "UFSERJ",
+    "campeonato": "Copa Rio de Futsal",
+    "temporada": 2026,
+    "categoria": "Sub-11 Masculino",
+    "fonte": "https://www.ufserj.com.br/futsal/copa-rio-de-futsal/1-edicao-ano-2026/5638/categoria/sub-11-masculino/21048/estatisticas/defesa",
+    "criterio": "media",
+    "fase": "Ranking oficial",
+    "fonte_status": "https://www.ufserj.com.br/futsal/copa-rio-de-futsal/1-edicao-ano-2026/5638/categoria/sub-11-masculino/21048",
+    "total_equipes": 8,
+    "equipes": [
+      {
+        "equipe": "2K Sports",
+        "jogos": 7,
+        "gols_sofridos": 20,
+        "media": 2.8571,
+        "posicao": 3,
+        "clube": "2K Sports",
+        "melhor_defesa": false
+      }
+    ],
+    "ranking": [
+      {
+        "equipe": "Hebraica Futsal",
+        "jogos": 6,
+        "gols_sofridos": 7,
+        "media": 1.1667,
+        "posicao": 1
+      },
+      {
+        "equipe": "Grau 10 Futsal",
+        "jogos": 7,
+        "gols_sofridos": 17,
+        "media": 2.4286,
+        "posicao": 2
+      },
+      {
+        "equipe": "2K Sports",
+        "jogos": 7,
+        "gols_sofridos": 20,
+        "media": 2.8571,
+        "posicao": 3
+      },
+      {
+        "equipe": "Atletico Guanabara",
+        "jogos": 6,
+        "gols_sofridos": 18,
+        "media": 3.0,
+        "posicao": 4
+      },
+      {
+        "equipe": "Atlântico 021",
+        "jogos": 6,
+        "gols_sofridos": 20,
+        "media": 3.3333,
+        "posicao": 5
+      },
+      {
+        "equipe": "Bangu A.C.",
+        "jogos": 6,
+        "gols_sofridos": 25,
+        "media": 4.1667,
+        "posicao": 6
+      },
+      {
+        "equipe": "Atl. Rocha Miranda",
+        "jogos": 6,
+        "gols_sofridos": 29,
+        "media": 4.8333,
+        "posicao": 7
+      },
+      {
+        "equipe": "C.C. Belford Roxo",
+        "jogos": 6,
+        "gols_sofridos": 35,
+        "media": 5.8333,
+        "posicao": 8
+      }
+    ],
+    "consultado_em": "2026-12-11T12:06:58.826278+00:00",
+    "modo": "online",
+    "status": "ok",
+    "status_campeonato": "em_andamento",
+    "fase_atual": "Semi Final",
+    "encerrado_em": null,
+    "campeao": null,
+    "vice_campeao": null,
+    "finais": [],
+    "ultima_verificacao_status": "2026-12-11T12:06:58.826278+00:00",
+    "status_consulta_campeonato": "ok",
+    "diagnostico_ranking": {
+      "equipes_classificacao": 8,
+      "equipes_ranking": 8,
+      "ausentes_no_ranking": [],
+      "somente_no_ranking": []
+    },
+    "status_indicadores": "provisorio"
+  },
+  {
+    "federacao": "UFSERJ",
+    "campeonato": "Campeonato Estadual de Futsal de Base",
+    "temporada": 2026,
+    "categoria": "Sub-11 Masculino",
+    "fonte": "https://www.ufserj.com.br/futsal/campeonato-estadual-de-futsal-de-base/1-edicao-ano-2026/5387/categoria/sub-11-masculino/20066/estatisticas/defesa",
+    "criterio": "media",
+    "fase": "Ranking oficial",
+    "fonte_status": "https://www.ufserj.com.br/futsal/campeonato-estadual-de-futsal-de-base/1-edicao-ano-2026/5387/categoria/sub-11-masculino/20066",
+    "total_equipes": 7,
+    "equipes": [
+      {
+        "equipe": "Boqueirão do Passeio",
+        "jogos": 13,
+        "gols_sofridos": 38,
+        "media": 2.9231,
+        "posicao": 1,
+        "clube": "Boqueirão",
+        "melhor_defesa": true
+      }
+    ],
+    "ranking": [
+      {
+        "equipe": "Boqueirão do Passeio",
+        "jogos": 13,
+        "gols_sofridos": 38,
+        "media": 2.9231,
+        "posicao": 1
+      },
+      {
+        "equipe": "Rio Esporte",
+        "jogos": 13,
+        "gols_sofridos": 40,
+        "media": 3.0769,
+        "posicao": 2
+      },
+      {
+        "equipe": "Mello T.C./ACF7",
+        "jogos": 13,
+        "gols_sofridos": 46,
+        "media": 3.5385,
+        "posicao": 3
+      },
+      {
+        "equipe": "TS Academy",
+        "jogos": 12,
+        "gols_sofridos": 43,
+        "media": 3.5833,
+        "posicao": 4
+      },
+      {
+        "equipe": "FCD/BPCC",
+        "jogos": 13,
+        "gols_sofridos": 50,
+        "media": 3.8462,
+        "posicao": 5
+      },
+      {
+        "equipe": "BW Sports/Helênico",
+        "jogos": 12,
+        "gols_sofridos": 50,
+        "media": 4.1667,
+        "posicao": 6
+      },
+      {
+        "equipe": "Elite 5 Academy",
+        "jogos": 12,
+        "gols_sofridos": 70,
+        "media": 5.8333,
+        "posicao": 7
+      }
+    ],
+    "consultado_em": "2026-12-11T12:07:02.407161+00:00",
+    "modo": "online",
+    "status": "ok",
+    "status_campeonato": "em_andamento",
+    "fase_atual": "Semi Final",
+    "encerrado_em": null,
+    "campeao": null,
+    "vice_campeao": null,
+    "finais": [],
+    "ultima_verificacao_status": "2026-12-11T12:07:02.407161+00:00",
+    "status_consulta_campeonato": "ok",
+    "diagnostico_ranking": {
+      "equipes_classificacao": 7,
+      "equipes_ranking": 7,
+      "ausentes_no_ranking": [],
+      "somente_no_ranking": []
+    },
+    "status_indicadores": "provisorio"
+  }
+]
