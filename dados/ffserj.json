@@ -422,18 +422,18 @@
         "posicao": 24
       }
     ],
-    "consultado_em": "2026-12-15T00:06:05.753196+00:00",
+    "consultado_em": "2026-12-15T00:45:04.000991+00:00",
     "modo": "online",
     "status": "ok",
     "status_campeonato": "em_andamento",
-    "fase_atual": "SEMIFINAL",
+    "fase_atual": "FINAL",
     "encerrado_em": null,
     "campeao": null,
     "vice_campeao": null,
     "finais": [],
     "confrontos_playoffs": 15,
-    "confrontos_encerrados": 13,
-    "ultima_verificacao_status": "2026-12-15T00:06:05.753196+00:00",
+    "confrontos_encerrados": 14,
+    "ultima_verificacao_status": "2026-12-15T00:45:04.000991+00:00",
     "status_consulta_campeonato": "ok",
     "status_indicadores": "consolidado"
   }
