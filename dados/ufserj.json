@@ -134,7 +134,7 @@
         "posicao": 16
       }
     ],
-    "consultado_em": "2026-12-16T07:00:33.721195+00:00",
+    "consultado_em": "2026-12-16T18:03:57.686242+00:00",
     "modo": "online",
     "status": "ok",
     "status_campeonato": "em_andamento",
@@ -143,7 +143,7 @@
     "campeao": null,
     "vice_campeao": null,
     "finais": [],
-    "ultima_verificacao_status": "2026-12-16T07:00:33.721195+00:00",
+    "ultima_verificacao_status": "2026-12-16T18:03:57.686242+00:00",
     "status_consulta_campeonato": "ok",
     "diagnostico_ranking": {
       "equipes_classificacao": 16,
@@ -232,7 +232,7 @@
         "posicao": 8
       }
     ],
-    "consultado_em": "2026-12-16T07:00:37.723776+00:00",
+    "consultado_em": "2026-12-16T18:04:02.011579+00:00",
     "modo": "online",
     "status": "ok",
     "status_campeonato": "em_andamento",
@@ -241,7 +241,7 @@
     "campeao": null,
     "vice_campeao": null,
     "finais": [],
-    "ultima_verificacao_status": "2026-12-16T07:00:37.723776+00:00",
+    "ultima_verificacao_status": "2026-12-16T18:04:02.011579+00:00",
     "status_consulta_campeonato": "ok",
     "diagnostico_ranking": {
       "equipes_classificacao": 8,
@@ -412,7 +412,7 @@
         "posicao": 7
       }
     ],
-    "consultado_em": "2026-12-16T07:00:40.125558+00:00",
+    "consultado_em": "2026-12-16T18:04:05.483660+00:00",
     "modo": "online",
     "status": "ok",
     "status_campeonato": "em_andamento",
@@ -421,7 +421,7 @@
     "campeao": null,
     "vice_campeao": null,
     "finais": [],
-    "ultima_verificacao_status": "2026-12-16T07:00:40.125558+00:00",
+    "ultima_verificacao_status": "2026-12-16T18:04:05.483660+00:00",
     "status_consulta_campeonato": "ok",
     "diagnostico_ranking": {
       "equipes_classificacao": 7,
