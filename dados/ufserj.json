@@ -57,24 +57,24 @@
         "posicao": 5
       },
       {
-        "equipe": "FCD/BPCC",
-        "jogos": 6,
-        "gols_sofridos": 13,
-        "media": 2.1667,
-        "posicao": 6
-      },
-      {
         "equipe": "Irajá AC/1001 Auto Peças",
         "jogos": 8,
         "gols_sofridos": 18,
         "media": 2.25,
-        "posicao": 7
+        "posicao": 6
       },
       {
         "equipe": "Penha E.C.",
         "jogos": 8,
         "gols_sofridos": 19,
         "media": 2.375,
+        "posicao": 7
+      },
+      {
+        "equipe": "FCD/BPCC",
+        "jogos": 7,
+        "gols_sofridos": 18,
+        "media": 2.5714,
         "posicao": 8
       },
       {
@@ -99,17 +99,17 @@
         "posicao": 11
       },
       {
+        "equipe": "Bangu A.C.",
+        "jogos": 7,
+        "gols_sofridos": 29,
+        "media": 4.1429,
+        "posicao": 12
+      },
+      {
         "equipe": "CT Clube das Torcidas",
         "jogos": 7,
         "gols_sofridos": 30,
         "media": 4.2857,
-        "posicao": 12
-      },
-      {
-        "equipe": "Bangu A.C.",
-        "jogos": 6,
-        "gols_sofridos": 27,
-        "media": 4.5,
         "posicao": 13
       },
       {
@@ -134,7 +134,7 @@
         "posicao": 16
       }
     ],
-    "consultado_em": "2026-12-15T14:05:02.499029+00:00",
+    "consultado_em": "2026-12-16T07:00:33.721195+00:00",
     "modo": "online",
     "status": "ok",
     "status_campeonato": "em_andamento",
@@ -143,7 +143,7 @@
     "campeao": null,
     "vice_campeao": null,
     "finais": [],
-    "ultima_verificacao_status": "2026-12-15T14:05:02.499029+00:00",
+    "ultima_verificacao_status": "2026-12-16T07:00:33.721195+00:00",
     "status_consulta_campeonato": "ok",
     "diagnostico_ranking": {
       "equipes_classificacao": 16,
@@ -232,7 +232,7 @@
         "posicao": 8
       }
     ],
-    "consultado_em": "2026-12-15T14:05:14.126334+00:00",
+    "consultado_em": "2026-12-16T07:00:37.723776+00:00",
     "modo": "online",
     "status": "ok",
     "status_campeonato": "em_andamento",
@@ -241,7 +241,7 @@
     "campeao": null,
     "vice_campeao": null,
     "finais": [],
-    "ultima_verificacao_status": "2026-12-15T14:05:14.126334+00:00",
+    "ultima_verificacao_status": "2026-12-16T07:00:37.723776+00:00",
     "status_consulta_campeonato": "ok",
     "diagnostico_ranking": {
       "equipes_classificacao": 8,
@@ -412,7 +412,7 @@
         "posicao": 7
       }
     ],
-    "consultado_em": "2026-12-15T14:05:17.725372+00:00",
+    "consultado_em": "2026-12-16T07:00:40.125558+00:00",
     "modo": "online",
     "status": "ok",
     "status_campeonato": "em_andamento",
@@ -421,7 +421,7 @@
     "campeao": null,
     "vice_campeao": null,
     "finais": [],
-    "ultima_verificacao_status": "2026-12-15T14:05:17.725372+00:00",
+    "ultima_verificacao_status": "2026-12-16T07:00:40.125558+00:00",
     "status_consulta_campeonato": "ok",
     "diagnostico_ranking": {
       "equipes_classificacao": 7,
